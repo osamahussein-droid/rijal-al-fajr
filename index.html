@@ -115,7 +115,7 @@ $("fj").onchange=e=>{D.fajr=e.target.value||"04:50";S();tick()};
 $("al").onclick=()=>{D.alarm=!D.alarm;S();head();if(D.alarm)try{new (window.AudioContext||window.webkitAudioContext)().resume()}catch(e){}};
 $("who").onclick=welcome;
 /* ===== قائمة ⋮ ===== */
-const SUPPORT={wa:"",mail:""}; /* ضع رقم واتساب (مثال 2010xxxxxxx) أو بريد الدعم هنا */
+const SUPPORT={wa:"201025378980",mail:""};const SITE="https://osamahussein-droid.github.io/rijal-al-fajr/"; /* ضع رقم واتساب (مثال 2010xxxxxxx) أو بريد الدعم هنا */
 let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
 function menuClose(){const m=$("mu");if(m)m.remove()}
 function menuShow(inner){menuClose();const d=document.createElement("div");d.className="mu";d.id="mu";d.innerHTML=`<div class="bx">${inner}</div>`;d.onclick=e=>{if(e.target===d)menuClose()};document.body.append(d);return d}
@@ -129,8 +129,11 @@ if(a=="x")return menuClose();
 if(a=="th"){const d=menuShow(`<div class="tx"><h3>🎨 المظهر</h3></div><button data-t="light">☀️ فاتح (أبيض)</button><button data-t="dark">🌙 داكن (أخضر غامق)</button><button data-t="auto">🔄 تلقائي (حسب جهازك)</button><button data-t="back">رجوع</button>`);
 d.querySelectorAll("button").forEach(x=>x.onclick=()=>{const t=x.dataset.t;if(t=="back")return menuOpen();TH=t;try{localStorage.setItem("rf_th",t)}catch(e){}applyTh();menuOpen()});return}
 if(a=="me"){menuClose();return welcome()}
-if(a=="inst"){if(DIP){menuClose();DIP.prompt();DIP=null;return}
-return menuText("📲 تثبيت التطبيق","في كروم: اضغط ⋮ ثم <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.<br>لو التطبيق مثبّت بالفعل فهتلاقيه في شاشة موبايلك.")}
+if(a=="inst"){const d=menuShow(`<div class="tx"><h3>📲 تثبيت التطبيق</h3>رابط التطبيق:<br><b dir="ltr" style="word-break:break-all;color:var(--gold)">${SITE}</b><br>افتح الرابط في <b>كروم</b> ثم ⋮ ← <b>تثبيت التطبيق</b> (أو <b>إضافة إلى الشاشة الرئيسية</b>).</div>${DIP?'<button id="ig">📲 تثبيت الآن</button>':""}<button id="cp">📋 نسخ الرابط</button><button id="sh">📤 مشاركة الرابط</button><button id="mb">رجوع</button>`);
+$("mb").onclick=menuOpen;
+if($("ig"))$("ig").onclick=()=>{menuClose();if(DIP){DIP.prompt();DIP=null}};
+$("cp").onclick=()=>{try{navigator.clipboard.writeText(SITE).then(()=>toast("✅ تم نسخ الرابط"),()=>toast("انسخ الرابط يدويًا"))}catch(e){toast("انسخ الرابط يدويًا")}};
+$("sh").onclick=()=>{if(navigator.share)navigator.share({title:"رجال الفجر",text:"حمّل تطبيق رجال الفجر",url:SITE}).catch(()=>{});else{try{navigator.clipboard.writeText(SITE);toast("✅ تم نسخ الرابط")}catch(e){toast("انسخ الرابط يدويًا")}}};return}
 if(a=="help"){let l="";if(SUPPORT.wa)l+=`<a href="https://wa.me/${SUPPORT.wa}" target="_blank" style="color:var(--gold)">واتساب الدعم</a><br>`;if(SUPPORT.mail)l+=`<a href="mailto:${SUPPORT.mail}" style="color:var(--gold)">${SUPPORT.mail}</a>`;
 return menuText("💬 الدعم والتواصل",l||"وسيلة التواصل مع الدعم ستُضاف قريبًا إن شاء الله.<br>المؤسسون والداعمون يقدرون يشوفوا المجموعات للمساعدة.")}
 if(a=="priv")return menuText("🔒 سياسة الخصوصية","• كل قسم (رجال/نساء/أبناء) منفصل ولا يرى أحد صور غير قسمه.<br>• المجموعة مخفية عن غير أعضائها.<br>• الصور تُحفظ مصغّرة داخل قاعدة البيانات، وتسجيل الأبناء عن طريق ولي الأمر وبموافقته.<br>• تقدر تحذف حسابك وبياناتك في أي وقت من هذه القائمة.<br><span style='color:var(--mut)'>النص النهائي للسياسة سيُنشر قريبًا.</span>")
@@ -201,7 +204,7 @@ function tot(p){return Object.values(p.days||{}).reduce((a,v)=>a+v.filter(Boolea
 function rep(){const gs=D.groups.filter(g=>g.owner&&g.owner==D.me.id),L=D.people.filter(p=>gs.some(g=>g.id==p.gid)&&(cnt(p)<=2||!p.here));return`<h3>📋 تقرير مجموعتي — محتاجين تشجيع</h3>`+(!gs.length?'<div class="card">التقرير للمشرفين فقط: أنشئ مجموعة لتصبح مشرفها</div>':L.length?L.map(p=>`<div class="card">${esc(p.name)} — ${cnt(p)}/7 ${p.here?"":"🔴 في البيت"}</div>`).join(""):'<div class="card">ما شاء الله، الكل ملتزم 🌟</div>')}
 function wall(){return`<h3>💌 حائط الشكر والدعاء</h3><div class="row" style="margin:0 0 8px"><input id="wt" placeholder="اكتب شكرًا أو دعاء لزميل (بدون اسم)"><button id="wb">نشر</button></div>`+(D.wall||[]).map(w=>`<div class="m">${esc(w.t)}</div>`).join("")}
 function bw(){const b=$("wb");if(b)b.onclick=()=>{const t=$("wt").value.trim();if(!t)return;const w={id:id(),t,ts:Date.now()};(D.wall=D.wall||[]).unshift(w);put("wall",w);render()};
-document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.w);p.wk=p.wk||[];if(!p.wk.includes(D.me.n))p.wk.push(D.me.n);put("people",p);render()})}
+document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.w);p.wk=p.wk||[];if(!p.wk.includes(D.me.n))p.wk.push(D.me.n);put("people",p);render();if(p.tel){const t=String(p.tel).replace(/[^\d+]/g,"");if(t)location.href="tel:"+t;else toast("📵 رقم التليفون غير صحيح")}else toast("📵 مفيش رقم تليفون للشخص ده")})}
 function vk(x){return/سورة/.test(x[1])?0:/رواه|متفق/.test(x[1])?1:2}
 function fadl(){const t=V[Math.floor(Date.now()/864e5)%V.length];
 let h=`<div class="ban"><div style="font-size:13px">✨ ${["آية","حديث","حكمة"][vk(t)]} اليوم</div><div style="font-size:19px;margin:6px 0">${t[0]}</div><div style="font-size:13px">${t[1]}</div></div>`;
