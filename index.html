@@ -42,12 +42,23 @@ main{padding:10px;max-width:900px;margin:auto}
 .m b{color:var(--gold)}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 h3{margin:14px 0 8px}.fl{font-size:12px;padding:2px 8px;border-radius:20px;color:#fff;white-space:nowrap}.fl.g{background:var(--g)}.fl.r{background:var(--r)}.top{position:relative;overflow:hidden;text-shadow:0 1px 4px #0008}.top>*:not(#art){position:relative;z-index:1}
+
+.top>button#mnu{position:absolute;top:6px;left:6px;right:auto;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid #ffffff55;background:#00000033;color:#f3ecd9;font-size:24px;line-height:1;padding:0;cursor:pointer}
+.mu{position:fixed;inset:0;z-index:40;background:#000a;display:flex;align-items:flex-start;justify-content:flex-end;padding:60px 12px 12px}
+.mu .bx{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;min-width:250px;max-width:92vw;max-height:80vh;overflow:auto;box-shadow:0 10px 30px #0008}
+.mu .bx button{display:block;width:100%;text-align:right;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font-size:17px;padding:14px 16px;cursor:pointer;font-family:inherit}
+.mu .bx button:last-child{border-bottom:0}
+.mu .bx .dg{color:var(--r)}
+.mu .tx{padding:14px 16px;font-size:15px;line-height:1.9}
+.mu .tx h3{margin:0 0 8px;color:var(--gold)}
 </style></head><body>
-<div class="top"><div id="art" style="position:absolute;inset:0;z-index:0"></div><h1>🌅 رجال الفجر</h1><div class="clock" id="clk"></div>
+<div class="top"><div id="art" style="position:absolute;inset:0;z-index:0"></div><button id="mnu" aria-label="القائمة">⋮</button><h1>🌅 رجال الفجر</h1><div class="clock" id="clk"></div>
 <div class="cd"><span id="nx"></span><span id="pv"></span></div>
 <div class="row"><label>وقت الفجر <input type="time" id="fj" style="width:auto"></label><button class="alt" id="al" style="color:#f3ecd9;border-color:#ffffff55"></button><button class="alt" id="who" style="color:#f3ecd9;border-color:#ffffff55"></button></div></div>
 <div class="tabs" id="tabs"></div><main id="mn"></main><div id="ov"></div>
 <script>
+let TH="auto";try{TH=localStorage.getItem("rf_th")||"auto"}catch(e){}
+function applyTh(){const r=document.documentElement;if(TH=="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",TH)}applyTh();
 const V=[["﴿إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا﴾","سورة الإسراء ٧٨"],["﴿وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِّنَ اللَّيْلِ﴾","سورة هود ١١٤"],["﴿حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ﴾","سورة البقرة ٢٣٨"],["﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا﴾","سورة طه ١٣٠"],["﴿فَسُبْحَانَ اللَّهِ حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ﴾","سورة الروم ١٧"],["﴿وَالصُّبْحِ إِذَا تَنَفَّسَ﴾","سورة التكوير ١٨"],["﴿وَالْفَجْرِ ۝ وَلَيَالٍ عَشْرٍ﴾","سورة الفجر ١-٢"],["«ركعتا الفجر خير من الدنيا وما فيها»","رواه مسلم"],["«من صلى الصبح فهو في ذمة الله»","رواه مسلم"],["«من صلى العشاء في جماعة فكأنما قام نصف الليل، ومن صلى الصبح في جماعة فكأنما صلى الليل كله»","رواه مسلم"],["«لن يلج النار أحد صلى قبل طلوع الشمس وقبل غروبها» يعني الفجر والعصر","رواه مسلم"],["«من صلى البردين دخل الجنة» (الفجر والعصر)","متفق عليه"],["«أثقل الصلاة على المنافقين صلاة العشاء وصلاة الفجر، ولو يعلمون ما فيهما لأتوهما ولو حبوًا»","متفق عليه"],["«بشّر المشّائين في الظلم إلى المساجد بالنور التام يوم القيامة»","رواه أبو داود والترمذي"],["«يتعاقبون فيكم ملائكة بالليل وملائكة بالنهار، ويجتمعون في صلاة الفجر وصلاة العصر»","متفق عليه"],["«من صلى الفجر في جماعة ثم قعد يذكر الله حتى تطلع الشمس ثم صلى ركعتين كانت له كأجر حجة وعمرة تامة»","رواه الترمذي وحسّنه الألباني"],["«اللهم بارك لأمتي في بكورها»","رواه أبو داود والترمذي"],["يعقد الشيطان على رأس النائم ثلاث عقد، وتنحل بالذكر ثم الوضوء ثم الصلاة، فيصبح نشيطًا طيب النفس","متفق عليه (بالمعنى)"],["الفجر أول انتصار في يومك، فمن ربح أول معركة سهُل عليه باقي اليوم 💪","حكمة"],["من أحسن بدايته أحسن يومه: ابدأ بركعتين 🌅","حكمة"],["صديقك الحقيقي من يوقظك للفجر 🤍","حكمة"],["نصلي الفجر معًا، ونشجع بعضنا، ونكمل الطريق سويًا 🤝","من رجال الفجر"],["﴿وَاذْكُرِ اسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا﴾","سورة الإنسان ٢٥"],["﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ﴾","سورة غافر ٥٥"],["﴿إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ﴾","سورة العنكبوت ٤٥"],["﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ﴾","سورة البقرة ٤٥"],["﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾","سورة المؤمنون ١-٢"],["﴿وَالَّذِينَ هُمْ عَلَىٰ صَلَوَاتِهِمْ يُحَافِظُونَ﴾","سورة المؤمنون ٩"],["﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا﴾","سورة النساء ١٠٣"],["﴿وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا﴾","سورة طه ١٣٢"],["﴿وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَّكَ﴾","سورة الإسراء ٧٩"],["﴿إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا﴾","سورة المزمل ٦"],["﴿وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ﴾","سورة الذاريات ١٨"],["﴿فَالِقُ الْإِصْبَاحِ﴾","سورة الأنعام ٩٦"],["﴿سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ﴾","سورة القدر ٥"],["﴿حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ﴾","سورة البقرة ١٨٧"],["«صلاة الجماعة أفضل من صلاة الفذ بسبع وعشرين درجة»","متفق عليه"],["«ولو يعلمون ما في العتمة والصبح لأتوهما ولو حبوًا»","متفق عليه"],["«من غدا إلى المسجد أو راح أعدّ الله له في الجنة نزلًا كلما غدا أو راح»","متفق عليه"],["«سبعة يظلهم الله في ظله يوم لا ظل إلا ظله… ورجل قلبه معلق في المساجد»","متفق عليه"],["«إن مثل الصلوات الخمس كمثل نهر جارٍ غَمْر على باب أحدكم يغتسل منه كل يوم خمس مرات»","رواه مسلم"],["«الصلوات الخمس والجمعة إلى الجمعة ورمضان إلى رمضان مكفرات ما بينهن إذا اجتنب الكبائر»","رواه مسلم"],["كان النبي ﷺ يجلس في مصلاه بعد الفجر حتى تطلع الشمس","رواه مسلم (بالمعنى)"],["«ينزل ربنا كل ليلة إلى السماء الدنيا حين يبقى ثلث الليل الآخر فيقول: من يدعوني فأستجيب له؟ من يسألني فأعطيه؟ من يستغفرني فأغفر له؟»","متفق عليه"],["«ما من يوم يصبح العباد فيه إلا ملكان ينزلان، فيقول أحدهما: اللهم أعطِ منفقًا خلفًا»","متفق عليه"],["«من قال حين يصبح وحين يمسي: سبحان الله وبحمده مائة مرة، لم يأتِ أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه»","رواه مسلم"],["«أحب الأعمال إلى الله أدومها وإن قل»","متفق عليه"],["«تسحّروا فإن في السحور بركة»","متفق عليه"],["الفجر ميعاد بينك وبين ربك، فلا تُخلف الموعد 🤲","حكمة"],["من ثبت في الفجر ثبت في باقي يومه 🌿","حكمة"],["قومة الفجر تعبها ساعة وأجرها عمر ✨","حكمة"],["ابدأ يومك بالنور وسيتبعك التوفيق ☀️","حكمة"],["كل فجر فرصة جديدة، فلا تفوّتها 🌅","حكمة"],["شجّع أخاك على الفجر، ففي دلالتك له خير كثير 🤝","حكمة"],["النوم راحة ساعة، والفجر راحة للقلب كله 💚","حكمة"]];
 const SN={m:"رجال",f:"نساء",k:"أبناء"},DN=["سبت","أحد","اثنين","ثلاثاء","أربعاء","خميس","جمعة"];
 let D=null;try{D=JSON.parse(localStorage.getItem("rf"))}catch(e){}
@@ -103,6 +114,38 @@ $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;g
 $("fj").onchange=e=>{D.fajr=e.target.value||"04:50";S();tick()};
 $("al").onclick=()=>{D.alarm=!D.alarm;S();head();if(D.alarm)try{new (window.AudioContext||window.webkitAudioContext)().resume()}catch(e){}};
 $("who").onclick=welcome;
+/* ===== قائمة ⋮ ===== */
+const SUPPORT={wa:"",mail:""}; /* ضع رقم واتساب (مثال 2010xxxxxxx) أو بريد الدعم هنا */
+let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
+function menuClose(){const m=$("mu");if(m)m.remove()}
+function menuShow(inner){menuClose();const d=document.createElement("div");d.className="mu";d.id="mu";d.innerHTML=`<div class="bx">${inner}</div>`;d.onclick=e=>{if(e.target===d)menuClose()};document.body.append(d);return d}
+function menuText(h,t){menuShow(`<div class="tx"><h3>${h}</h3>${t}</div><button id="mb">رجوع</button>`);$("mb").onclick=menuOpen}
+function menuOpen(){
+const me=D.me?`${esc(D.me.n)} · ${SN[D.me.s]}`:"غير مسجّل";
+const d=menuShow(`<button data-a="me">👤 حسابي: ${me}</button><button data-a="th">🎨 المظهر: ${TH=="light"?"فاتح ☀️":TH=="dark"?"داكن 🌙":"تلقائي"}</button><button data-a="inst">📲 تثبيت التطبيق</button><button data-a="help">💬 الدعم والتواصل</button><button data-a="priv">🔒 سياسة الخصوصية</button><button data-a="about">ℹ️ عن التطبيق</button><button data-a="del" class="dg">🗑️ حذف حسابي وبياناتي</button><button data-a="x">✖ إغلاق</button>`);
+d.querySelectorAll("button").forEach(b=>b.onclick=()=>menuAct(b.dataset.a,b))}
+function menuAct(a,b){
+if(a=="x")return menuClose();
+if(a=="th"){const d=menuShow(`<div class="tx"><h3>🎨 المظهر</h3></div><button data-t="light">☀️ فاتح (أبيض)</button><button data-t="dark">🌙 داكن (أخضر غامق)</button><button data-t="auto">🔄 تلقائي (حسب جهازك)</button><button data-t="back">رجوع</button>`);
+d.querySelectorAll("button").forEach(x=>x.onclick=()=>{const t=x.dataset.t;if(t=="back")return menuOpen();TH=t;try{localStorage.setItem("rf_th",t)}catch(e){}applyTh();menuOpen()});return}
+if(a=="me"){menuClose();return welcome()}
+if(a=="inst"){if(DIP){menuClose();DIP.prompt();DIP=null;return}
+return menuText("📲 تثبيت التطبيق","في كروم: اضغط ⋮ ثم <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.<br>لو التطبيق مثبّت بالفعل فهتلاقيه في شاشة موبايلك.")}
+if(a=="help"){let l="";if(SUPPORT.wa)l+=`<a href="https://wa.me/${SUPPORT.wa}" target="_blank" style="color:var(--gold)">واتساب الدعم</a><br>`;if(SUPPORT.mail)l+=`<a href="mailto:${SUPPORT.mail}" style="color:var(--gold)">${SUPPORT.mail}</a>`;
+return menuText("💬 الدعم والتواصل",l||"وسيلة التواصل مع الدعم ستُضاف قريبًا إن شاء الله.<br>المؤسسون والداعمون يقدرون يشوفوا المجموعات للمساعدة.")}
+if(a=="priv")return menuText("🔒 سياسة الخصوصية","• كل قسم (رجال/نساء/أبناء) منفصل ولا يرى أحد صور غير قسمه.<br>• المجموعة مخفية عن غير أعضائها.<br>• الصور تُحفظ مصغّرة داخل قاعدة البيانات، وتسجيل الأبناء عن طريق ولي الأمر وبموافقته.<br>• تقدر تحذف حسابك وبياناتك في أي وقت من هذه القائمة.<br><span style='color:var(--mut)'>النص النهائي للسياسة سيُنشر قريبًا.</span>")
+if(a=="about")return menuText("ℹ️ رجال الفجر","موقع وتطبيق ويب لمتابعة صلاة الفجر وتشجيع الالتزام بين الأهل والأصدقاء.<br>الإصدار التجريبي 0.1")
+if(a=="del"){if(!b.dataset.c){b.dataset.c=1;b.textContent="⚠️ اضغط مرة تانية للتأكيد (لا رجعة فيه)";return}
+menuClose();wipeMe()}}
+function wipeMe(){const ps=[];
+if(fdb&&UID){(D.people||[]).filter(p=>p.by==UID).forEach(p=>ps.push(fdb.collection("people").doc(p.id).delete().catch(()=>{})));
+(D.groups||[]).filter(g=>g.owner==UID).forEach(g=>ps.push(fdb.collection("groups").doc(g.id).delete().catch(()=>{})));
+(D.joined||[]).forEach(g=>ps.push(fdb.collection("members").doc(g+"_"+UID).delete().catch(()=>{})))}
+Promise.all(ps).then(()=>{try{localStorage.removeItem("rf")}catch(e){}
+try{window.firebase&&firebase.auth().signOut()}catch(e){}
+toast("تم حذف بياناتك");setTimeout(()=>location.reload(),900)})}
+$("mnu").onclick=menuOpen;
+
 function cyc(){const n=new Date(),[h,m]=D.fajr.split(":").map(Number),t=new Date(n);t.setHours(h,m,0,0);return ws(n>=t?n:new Date(n-864e5))}
 function cnt(p){const[k]=cyc();return(p.days[k]||[]).filter(Boolean).length}
 function isOwn(g){return !g.owner||g.owner==D.me.id}
