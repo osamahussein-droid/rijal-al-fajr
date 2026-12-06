@@ -70,7 +70,7 @@ function visG(g){return !!g&&(ADM||g.owner==D.me.id||D.joined.includes(g.id))}
 function vis(p){return !p.gid||visG(D.groups.find(g=>g.id==p.gid))}
 function put(c,o){if(fdb)fdb.collection(c).doc(o.id).set(o).catch(()=>toast("🔒 غير مسموح"));S()}
 function fbInit(){if(CFG.apiKey.indexOf("PASTE")==0||!window.firebase)return Promise.resolve();
-try{firebase.initializeApp(CFG);fdb=firebase.firestore();DB=fdb;return firebase.auth().signInAnonymously().then(c=>{UID=c.user.uid;return fdb.doc("admins/"+UID).get().then(d=>{ADM=d.exists}).catch(()=>{})}).catch(()=>toast("⚠️ تعذّر الاتصال بالخادم"))}catch(e){return Promise.resolve()}}
+try{firebase.initializeApp(CFG);fdb=firebase.firestore();DB=fdb;try{fdb.enablePersistence({synchronizeTabs:true}).catch(()=>{})}catch(e){}return firebase.auth().signInAnonymously().then(c=>{UID=c.user.uid;return fdb.doc("admins/"+UID).get().then(d=>{ADM=d.exists}).catch(()=>{})}).catch(()=>toast("⚠️ تعذّر الاتصال بالخادم"))}catch(e){return Promise.resolve()}}
 function uniq(a){return Object.values(Object.fromEntries(a.map(x=>[x.id,x])))}
 function rebuild(){const A=k=>Object.keys(src).filter(x=>x.startsWith(k)).flatMap(x=>src[x]);
 D.people=uniq(A("p"));D.groups=uniq(A("g"));D.msgs={};A("m").sort((x,y)=>x.ts-y.ts).forEach(m=>(D.msgs[m.g]=D.msgs[m.g]||[]).push(m));D.wall=src.wall||[];S();
