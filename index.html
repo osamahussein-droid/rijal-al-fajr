@@ -87,7 +87,7 @@ function regUser(){if(!fdb||!UID)return Promise.resolve();const r=fdb.doc("users
 return r.get().then(d=>{if(d.exists){if(d.data().sec!=D.me.s){D.me.s=d.data().sec;toast("قسمك المسجّل: "+SN[D.me.s])}}else return r.set({sec:D.me.s,n:D.me.n})}).catch(()=>{})}
 async function mkGroup(g){D.groups.push(g);D.joined.push(g.id);S();if(!fdb){render();return}
 try{await fdb.doc("groups/"+g.id).set(g);await fdb.doc("codes/"+g.code).set({g:g.id});await fdb.doc("members/"+g.id+"_"+UID).set({g:g.id,uid:UID,code:g.code})}catch(e){toast("⚠️ تعذّر إنشاء المجموعة")}render()}
-function joinCode(c){if(!fdb)return toast("الانضمام يحتاج اتصال بالخادم");fdb.doc("codes/"+c).get().then(d=>{if(!d.exists)return toast("❌ الكود غير صحيح");const g=d.data().g;return fdb.doc("members/"+g+"_"+UID).set({g,uid:UID,code:c}).then(()=>toast("✅ تم الانضمام"))}).catch(()=>toast("❌ الكود غير صحيح"))}
+function joinCode(c){if(!fdb||!UID)return toast("الانضمام يحتاج اتصال بالخادم");regUser().then(()=>fdb.doc("codes/"+c).get()).then(d=>{if(!d.exists)return toast("❌ الكود غير صحيح");const g=d.data().g;return fdb.doc("members/"+g+"_"+UID).set({g,uid:UID,code:c}).then(()=>toast("✅ تم الانضمام"))}).catch(e=>{const k=(e&&e.code)||"";toast(k=="permission-denied"?"🔒 غير مسموح: تأكد إن المجموعة في نفس قسمك":"⚠️ تعذّر الانضمام ("+(k||"خطأ")+")")})}
 function boot(){fbInit().then(()=>{if(UID&&D.me)D.me.id=UID;startSync();render()})}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
