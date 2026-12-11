@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>رجال الفجر</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b6b4a"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>رجال الفجر</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b6b4a"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js"></script>
 <style>
 :root{--bg:#f4f8f3;--card:#fff;--ink:#12382b;--mut:#5f7a6e;--gold:#c9a227;--g:#1e9e5a;--r:#d9534f;--line:#d7e5da;--hd:#0b6b4a;--hi:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a2a20;--card:#103d2e;--ink:#f5ecd0;--mut:#a9c7b8;--line:#1f5a45;--hd:#0b6b4a;--hi:#fff}}
@@ -51,11 +51,45 @@ h3{margin:14px 0 8px}.fl{font-size:12px;padding:2px 8px;border-radius:20px;color
 .mu .bx .dg{color:var(--r)}
 .mu .tx{padding:14px 16px;font-size:15px;line-height:1.9}
 .mu .tx h3{margin:0 0 8px;color:var(--gold)}
+
+.dt{margin-top:2px}.dt .dn{font-size:21px;font-weight:700;color:#f4d675}
+.dt .dd{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:4px;font-size:14px}
+.dt .dd span{background:#ffffff1f;padding:4px 12px;border-radius:20px}
+#fs{max-width:900px;margin:10px auto 0;padding:0 10px}
+.fsb{background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--gold);border-radius:18px;padding:10px 12px;cursor:pointer;box-shadow:0 3px 10px #0b6b4a1a;line-height:1.9}
+.fsb .t{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.fsb .tip{background:#c9a22722;border-radius:10px;padding:2px 10px;margin-top:4px;font-size:14px}
+.ch{display:inline-block;font-size:11px;padding:1px 9px;border-radius:20px;color:#fff;vertical-align:middle}
+.ch.f{background:#b8860b}.ch.s{background:var(--g)}.ch.n{background:#4a7fa5}.ch.h{background:var(--r)}
+.pgs{position:relative;z-index:15}
+.pg{position:fixed;inset:0;z-index:15;background:var(--bg);display:flex;flex-direction:column;overscroll-behavior:contain}
+.pg.in{animation:pgin .22s ease-out}
+@keyframes pgin{from{transform:translateX(-30px);opacity:0}to{transform:none;opacity:1}}
+.pgt{flex:none;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 12px 10px;background:linear-gradient(135deg,#0b6b4a,#0f8a5f);border-bottom:3px solid #d4af37;color:#f4d675;box-shadow:0 4px 14px #0b6b4a44}
+.pgb{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff55;background:#00000033;color:#f3ecd9;font-size:22px;line-height:1;padding:0;flex:none}
+.pgn{font-size:19px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pgc{flex:1;overflow:auto;padding:12px 12px calc(28px + env(safe-area-inset-bottom,0px));width:100%;max-width:900px;margin:0 auto}
+.rw{cursor:pointer}.rw:active{transform:scale(.99)}.chv{color:var(--gold);font-size:26px;line-height:1;flex:none}
+.lamp{width:22px;height:22px;border-radius:50%;flex:none;background:#8a9a92;opacity:.35;border:2px solid #0003;transition:.2s}
+.lamp.g{background:var(--g);opacity:1;box-shadow:0 0 12px 3px var(--g)}.lamp.r{background:var(--r);opacity:1;box-shadow:0 0 12px 3px var(--r)}
+.lamp.big{width:38px;height:38px}
+.tdy .tdh{font-size:15px;color:var(--mut)}.tdy .tdh b{color:var(--ink);font-size:18px}
+.tdy .tq{font-size:20px;font-weight:700;margin:8px 0}
+.lr{display:flex;align-items:center;gap:12px}.ab{display:flex;gap:8px;flex:1}.ab button{flex:1;padding:12px 4px;font-size:17px}
+.ab button.y.sel{background:var(--g);color:#fff;border-color:var(--g)}.ab button.n.sel{background:var(--r);color:#fff;border-color:var(--r)}
+.d{background:var(--line);color:var(--ink)}.d.g{background:var(--g);color:#fff}.d.rr{background:var(--r);color:#fff}
+.pg .d{padding:10px 0;font-size:12px}
+.fl.n{background:#8a9a92}
+#mt{flex:1;min-width:0;width:auto}#sd{flex:none}
+.d.sl{box-shadow:0 0 0 3px var(--gold)}
+.hmw{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.hm{width:18px;height:18px;border-radius:5px;background:var(--line)}.hm.g{background:var(--g)}.hm.rr{background:var(--r)}
+.mi{max-width:100%;max-height:220px;border-radius:10px;display:block;margin-top:4px;cursor:zoom-in}.m audio{width:100%;margin-top:4px}.m .mf{color:var(--gold);word-break:break-all}
+.rec{position:fixed;left:10px;right:10px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--card);border:2px solid var(--r);border-radius:16px;padding:10px 12px;align-items:center;gap:10px;box-shadow:0 8px 24px #0006}.rec span{flex:1;font-weight:700;color:var(--r)}
 </style></head><body>
-<div class="top"><div id="art" style="position:absolute;inset:0;z-index:0"></div><button id="mnu" aria-label="القائمة">⋮</button><h1>🌅 رجال الفجر</h1><div class="clock" id="clk"></div>
+<div class="top"><div id="art" style="position:absolute;inset:0;z-index:0"></div><button id="mnu" aria-label="القائمة">⋮</button><h1>🌅 رجال الفجر</h1><div class="clock" id="clk"></div><div class="dt" id="dt"></div>
 <div class="cd"><span id="nx"></span><span id="pv"></span></div>
 <div class="row"><label>وقت الفجر <input type="time" id="fj" style="width:auto"></label><button class="alt" id="al" style="color:#f3ecd9;border-color:#ffffff55"></button><button class="alt" id="who" style="color:#f3ecd9;border-color:#ffffff55"></button></div></div>
-<div class="tabs" id="tabs"></div><main id="mn"></main><div id="ov"></div>
+<div id="fs"></div><div class="tabs" id="tabs"></div><main id="mn"></main><div id="pgs" class="pgs"></div><input type="file" id="gfi" hidden><div id="rec" class="rec" style="display:none"><span id="rect">⏺ 0:00</span><button id="recs">إرسال ✅</button><button id="recx" class="alt">إلغاء ✖</button></div><div id="ov"></div>
 <script>
 let TH="auto";try{TH=localStorage.getItem("rf_th")||"auto"}catch(e){}
 function applyTh(){const r=document.documentElement;if(TH=="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",TH)}applyTh();
@@ -63,14 +97,14 @@ const V=[["﴿إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْه
 const SN={m:"رجال",f:"نساء",k:"أبناء"},DN=["سبت","أحد","اثنين","ثلاثاء","أربعاء","خميس","جمعة"];
 let D=null;try{D=JSON.parse(localStorage.getItem("rf"))}catch(e){}
 D=D||{me:null,fajr:"04:50",alarm:false,people:[],groups:[],msgs:{},joined:[]};
-const S=()=>{try{localStorage.setItem("rf",JSON.stringify(D))}catch(e){}};
+const S=()=>{try{localStorage.setItem("rf",JSON.stringify(D,(k,v)=>k=="md"?undefined:v))}catch(e){}};
 let DB=null,fdb=null,UID=null,ADM=false,subs=[],src={},gl={};
 const CFG={apiKey:"AIzaSyDPKfL5rwgfqCrQxSCM1Wzip5GclbN2kgU",authDomain:"rijal-alfajr-a4fdc.firebaseapp.com",projectId:"rijal-alfajr-a4fdc",appId:"1:641792071595:web:36728c8be78d561091a4ee"};
 function visG(g){return !!g&&(ADM||g.owner==D.me.id||D.joined.includes(g.id))}
 function vis(p){return !p.gid||visG(D.groups.find(g=>g.id==p.gid))}
 function put(c,o){if(fdb)fdb.collection(c).doc(o.id).set(o).catch(()=>toast("🔒 غير مسموح"));S()}
 function fbInit(){if(CFG.apiKey.indexOf("PASTE")==0||!window.firebase)return Promise.resolve();
-try{firebase.initializeApp(CFG);fdb=firebase.firestore();DB=fdb;try{fdb.enablePersistence({synchronizeTabs:true}).catch(()=>{})}catch(e){}return firebase.auth().signInAnonymously().then(c=>{UID=c.user.uid;return fdb.doc("admins/"+UID).get().then(d=>{ADM=d.exists}).catch(()=>{})}).catch(()=>toast("⚠️ تعذّر الاتصال بالخادم"))}catch(e){return Promise.resolve()}}
+try{firebase.initializeApp(EXT.bucket?Object.assign({},CFG,{storageBucket:EXT.bucket}):CFG);fdb=firebase.firestore();DB=fdb;try{fdb.enablePersistence({synchronizeTabs:true}).catch(()=>{})}catch(e){}return firebase.auth().signInAnonymously().then(c=>{UID=c.user.uid;return fdb.doc("admins/"+UID).get().then(d=>{ADM=d.exists}).catch(()=>{})}).catch(()=>toast("⚠️ تعذّر الاتصال بالخادم"))}catch(e){return Promise.resolve()}}
 function uniq(a){return Object.values(Object.fromEntries(a.map(x=>[x.id,x])))}
 function rebuild(){const A=k=>Object.keys(src).filter(x=>x.startsWith(k)).flatMap(x=>src[x]);
 D.people=uniq(A("p"));D.groups=uniq(A("g"));D.msgs={};A("m").sort((x,y)=>x.ts-y.ts).forEach(m=>(D.msgs[m.g]=D.msgs[m.g]||[]).push(m));D.wall=src.wall||[];S();
@@ -88,19 +122,19 @@ return r.get().then(d=>{if(d.exists){if(d.data().sec!=D.me.s){D.me.s=d.data().se
 async function mkGroup(g){D.groups.push(g);D.joined.push(g.id);S();if(!fdb){render();return}
 try{await fdb.doc("groups/"+g.id).set(g);await fdb.doc("codes/"+g.code).set({g:g.id});await fdb.doc("members/"+g.id+"_"+UID).set({g:g.id,uid:UID,code:g.code})}catch(e){toast("⚠️ تعذّر إنشاء المجموعة")}render()}
 function joinCode(c){if(!fdb||!UID)return toast("الانضمام يحتاج اتصال بالخادم");regUser().then(()=>fdb.doc("codes/"+c).get()).then(d=>{if(!d.exists)return toast("❌ الكود غير صحيح");const g=d.data().g;return fdb.doc("members/"+g+"_"+UID).set({g,uid:UID,code:c}).then(()=>toast("✅ تم الانضمام"))}).catch(e=>{const k=(e&&e.code)||"";toast(k=="permission-denied"?"🔒 غير مسموح: تأكد إن المجموعة في نفس قسمك":"⚠️ تعذّر الانضمام ("+(k||"خطأ")+")")})}
-function boot(){fbInit().then(()=>{if(UID&&D.me)D.me.id=UID;startSync();render()})}
+function boot(){fbInit().then(()=>{if(UID&&D.me)D.me.id=UID;startSync();render();if(NT)pushReg()})}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function FW(){return !!(D&&D.me&&D.me.s=="f")}const G=(m,f)=>FW()?f:m;
 const id=()=>Math.random().toString(36).slice(2,9);
 function ws(d){const x=new Date(d);x.setHours(0,0,0,0);const i=(x.getDay()+1)%7;x.setDate(x.getDate()-i);return[x.toDateString(),i]}
 function heroTime(){const n=new Date(),d=n.getDay(),h=n.getHours();return(d==5&&h>=20)||(d==6&&h<12)}
-let tab=heroTime()?"hero":"ind",gsel=null,form=null;
+let tab=heroTime()?"hero":"ind";
 function welcome(){const v=V[Math.floor(Math.random()*V.length)];
 $("ov").innerHTML=`<div class="ov"><h2 style="color:#f1c866;margin:0">🌅 رجال الفجر</h2><div class="v">${v[0]}<div class="meta" style="color:#f1c866;margin-top:6px">${v[1]}</div></div><input id="nm" placeholder="اسمك" value="${esc(D.me?D.me.n:"")}"><div>أنت:</div><div class="bs"><button data-s="m">رجل 👨</button><button data-s="f">امرأة 👩</button><button data-s="k">ابن / ابنة (أسجّل لابني أو ابنتي) 🧒</button></div><div class="meta" style="color:#cbd5e1">كل قسم منفصل تمامًا للحفاظ على الخصوصية</div></div>`;
 $("ov").querySelectorAll("button").forEach(b=>b.onclick=()=>{const n=$("nm").value.trim();if(!n){$("nm").focus();return}D.me={id:UID||(D.me&&D.me.id)||id(),n,s:b.dataset.s};regUser().then(()=>{S();$("ov").innerHTML="";startSync();render()})})}
-function tick(){if(artDay()!==ARTD)art();const n=new Date(),[h,m]=D.fajr.split(":").map(Number);
-$("clk").textContent=n.toLocaleTimeString("en-GB");
+function tick(){{const k=dayKey(new Date());if(k!==DK){DK=k;autoFajr();dateUp();fastUp();pushSync()}}if(artDay()!==ARTD)art();const n=new Date(),[h,m]=D.fajr.split(":").map(Number);
+$("clk").textContent=n.toLocaleTimeString("en-GB");ntTick(n);rmTick(n);
 let t=new Date(n);t.setHours(h,m,0,0);let nx=t>n?t:new Date(t.getTime()+864e5),pv=t<=n?t:new Date(t.getTime()-864e5);
 const a=Math.floor((nx-n)/6e4),b=Math.floor((n-pv)/6e4);
 $("nx").textContent=`⏳ باقي على الفجر ${Math.floor(a/60)} س ${a%60} د`;
@@ -111,8 +145,8 @@ $("ov").innerHTML=`<div class="ov"><h1>🕌 حان الآن وقت الفجر</h
 function head(){$("al").textContent=D.alarm?"🔔 المنبه شغّال":"🔕 شغّل المنبه";$("who").textContent=D.me?`${D.me.n} · ${SN[D.me.s]} (تغيير)`:"";$("fj").value=D.fajr;
 const T=[["ind","👤 فردي",1],["grp","👥 مجموعات",1],["fadl","🌙 فضل الفجر"],["hero",G("🏆 أبطال الفجر","🏆 بطلات الفجر")],["rep","📋 تقرير مجموعتي"],["wall","💌 الشكر"]];
 $("tabs").innerHTML=T.map(t=>`<button class="${tab==t[0]?"on":"alt"}" data-t="${t[0]}" style="${t[2]?"flex:1 1 45%;font-size:20px;padding:14px 8px":"flex:1 1 30%"}">${t[1]}</button>`).join("");
-$("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;gsel=null;form=null;render()})}
-$("fj").onchange=e=>{D.fajr=e.target.value||"04:50";S();tick()};
+$("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()})}
+$("fj").onchange=e=>{D.fajr=e.target.value||"04:50";if(AUTO){AUTO=false;try{localStorage.setItem("rf_auto","0")}catch(x){}toast("تم إيقاف الضبط التلقائي")}S();tick();pushSync()};
 $("al").onclick=()=>{D.alarm=!D.alarm;S();head();if(D.alarm)try{new (window.AudioContext||window.webkitAudioContext)().resume()}catch(e){}};
 $("who").onclick=welcome;
 /* ===== قائمة ⋮ ===== */
@@ -123,12 +157,19 @@ function menuShow(inner){menuClose();const d=document.createElement("div");d.cla
 function menuText(h,t){menuShow(`<div class="tx"><h3>${h}</h3>${t}</div><button id="mb">رجوع</button>`);$("mb").onclick=menuOpen}
 function menuOpen(){
 const me=D.me?`${esc(D.me.n)} · ${SN[D.me.s]}`:"غير مسجّل";
-const d=menuShow(`<button data-a="me">👤 حسابي: ${me}</button><button data-a="th">🎨 المظهر: ${TH=="light"?"فاتح ☀️":TH=="dark"?"داكن 🌙":"تلقائي"}</button><button data-a="inst">📲 تثبيت التطبيق</button><button data-a="help">💬 الدعم والتواصل</button><button data-a="priv">🔒 سياسة الخصوصية</button><button data-a="about">ℹ️ عن التطبيق</button><button data-a="del" class="dg">🗑️ حذف حسابي وبياناتي</button><button data-a="x">✖ إغلاق</button>`);
+const d=menuShow(`<button data-a="me">👤 حسابي: ${me}</button><button data-a="th">🎨 المظهر: ${TH=="light"?"فاتح ☀️":TH=="dark"?"داكن 🌙":"تلقائي"}</button><button data-a="pt">🕌 مواقيت الصلاة</button><button data-a="nt">🔔 التنبيهات: ${NT?"شغّالة":"مقفولة"}</button><button data-a="qt">🎧 تجربة تلاوة الآية الآن</button><button data-a="snd">🔊 تلاوة الفتح: ${SND?"شغّالة":"مقفولة"}</button><button data-a="hj">📆 ضبط التاريخ الهجري</button><button data-a="inst">📲 تثبيت التطبيق</button><button data-a="help">💬 الدعم والتواصل</button><button data-a="priv">🔒 سياسة الخصوصية</button><button data-a="about">ℹ️ عن التطبيق</button><button data-a="del" class="dg">🗑️ حذف حسابي وبياناتي</button><button data-a="x">✖ إغلاق</button>`);
 d.querySelectorAll("button").forEach(b=>b.onclick=()=>menuAct(b.dataset.a,b))}
 function menuAct(a,b){
 if(a=="x")return menuClose();
 if(a=="th"){const d=menuShow(`<div class="tx"><h3>🎨 المظهر</h3></div><button data-t="light">☀️ فاتح (أبيض)</button><button data-t="dark">🌙 داكن (أخضر غامق)</button><button data-t="auto">🔄 تلقائي (حسب جهازك)</button><button data-t="back">رجوع</button>`);
 d.querySelectorAll("button").forEach(x=>x.onclick=()=>{const t=x.dataset.t;if(t=="back")return menuOpen();TH=t;try{localStorage.setItem("rf_th",t)}catch(e){}applyTh();menuOpen()});return}
+if(a=="pt"){menuClose();return pgPush({t:"pt"})}
+if(a=="nt"){if(NT){NT=false;try{localStorage.setItem("rf_nt","0")}catch(e){}pushOff();return menuOpen()}
+if(!("Notification" in window))return toast("جهازك لا يدعم التنبيهات");Notification.requestPermission().then(r=>{if(r=="granted"){NT=true;try{localStorage.setItem("rf_nt","1")}catch(e){}toast("✅ تم تفعيل التنبيهات");pushReg()}else toast("التنبيهات مرفوضة من إعدادات المتصفح");menuOpen()});return}
+if(a=="qt"){menuClose();return qtest()}
+if(a=="snd"){SND=!SND;try{localStorage.setItem("rf_snd",SND?"1":"0")}catch(e){}if(SND){QDONE=false;if(QAU)QAU.currentTime=0;qtry()}else if(QAU)QAU.pause();return menuOpen()}
+if(a=="hj"){const sh=()=>{const h=hij(new Date()),d=menuShow(`<div class="tx"><h3>📆 ضبط التاريخ الهجري</h3>التاريخ الهجري الظاهر: <b>${h?h.d+" "+HM[h.m-1]+" "+h.y+" هـ":"غير متاح على جهازك"}</b><br><span class="meta">لو اختلف يوم عن إعلان دار الإفتاء في مصر صحّحه من هنا. التعديل الحالي: ${HOFF>0?"+":""}${HOFF} يوم</span></div><button data-v="1">⏩ زوّد يوم</button><button data-v="-1">⏪ انقص يوم</button><button data-v="0">↺ إلغاء التعديل</button><button data-v="b">رجوع</button>`);
+d.querySelectorAll("button").forEach(x=>x.onclick=()=>{const v=x.dataset.v;if(v=="b")return menuOpen();HOFF=v=="0"?0:Math.max(-2,Math.min(2,HOFF+ +v));try{localStorage.setItem("rf_ho",HOFF)}catch(e){}DK=null;tick();sh()})};sh();return}
 if(a=="me"){menuClose();return welcome()}
 if(a=="inst"){const d=menuShow(`<div class="tx"><h3>📲 تثبيت التطبيق</h3>رابط التطبيق:<br><b dir="ltr" style="word-break:break-all;color:var(--gold)">${SITE}</b><br>افتح الرابط في <b>كروم</b> ثم ⋮ ← <b>تثبيت التطبيق</b> (أو <b>إضافة إلى الشاشة الرئيسية</b>).</div>${DIP?'<button id="ig">📲 تثبيت الآن</button>':""}<button id="cp">📋 نسخ الرابط</button><button id="sh">📤 مشاركة الرابط</button><button id="mb">رجوع</button>`);
 $("mb").onclick=menuOpen;
@@ -150,69 +191,229 @@ try{window.firebase&&firebase.auth().signOut()}catch(e){}
 toast("تم حذف بياناتك");setTimeout(()=>location.reload(),900)})}
 $("mnu").onclick=menuOpen;
 
-function cyc(){const n=new Date(),[h,m]=D.fajr.split(":").map(Number),t=new Date(n);t.setHours(h,m,0,0);return ws(n>=t?n:new Date(n-864e5))}
-function cnt(p){const[k]=cyc();return(p.days[k]||[]).filter(Boolean).length}
+/* ===== التاريخ والصيام ===== */
+const GM=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],HM=["محرم","صفر","ربيع الأول","ربيع الآخر","جمادى الأولى","جمادى الآخرة","رجب","شعبان","رمضان","شوال","ذو القعدة","ذو الحجة"],DF=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+let HOFF=0;try{HOFF=parseInt(localStorage.getItem("rf_ho"))||0}catch(e){}
+let HF=null;try{HF=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric"})}catch(e){}
+function hij(d){if(!HF)return null;try{const f=HF.formatToParts(new Date(d.getFullYear(),d.getMonth(),d.getDate()+HOFF,12)),g=t=>parseInt((f.find(x=>x.type==t)||{}).value),r={d:g("day"),m:g("month"),y:g("year")};return r.d&&r.m&&r.y>1300&&r.y<1700?r:null}catch(e){return null}}
+const dayKey=d=>d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate(),addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);let DK=null;
+const CC={"فرض":"f","سُنّة":"s","نافلة":"n","يحرم":"h"};
+function fastOf(d){const h=hij(d),w=d.getDay(),o=[],A=(t,ty,s)=>o.push({t,ty,s});
+if(h){
+if(h.m==9){A("صيام رمضان","فرض","فرض على كل مسلم بالغ قادر — تقبّل الله منا ومنكم");return o}
+if(h.m==10&&h.d==1){A("يوم عيد الفطر","يحرم","لا يجوز صيام يوم العيد");return o}
+if(h.m==12&&h.d==10){A("يوم عيد الأضحى","يحرم","لا يجوز صيام يوم العيد");return o}
+if(h.m==12&&h.d>=11&&h.d<=13){A("أيام التشريق","يحرم","أيام أكل وشرب وذكر لله — لا يجوز صيامها");return o}
+if(h.m==12&&h.d==9)A("صيام يوم عرفة","سُنّة","يكفّر ذنوب سنتين: الماضية والقادمة (لغير الحاج)");
+else if(h.m==12&&h.d<9)A("صيام أيام ذي الحجة","نافلة","العمل الصالح فيها أحب إلى الله من غيرها");
+if(h.m==1&&h.d==10)A("صيام عاشوراء","سُنّة","يكفّر ذنوب السنة الماضية");
+if(h.m==1&&h.d==9)A("صيام تاسوعاء","سُنّة","يُستحب مع عاشوراء");
+if(h.m==10&&h.d>=2)A("صيام الست من شوال","سُنّة","مع رمضان كصيام الدهر كله");
+if(h.d>=13&&h.d<=15)A("صيام الأيام البيض","سُنّة","ثلاثة أيام من كل شهر هجري: 13 و14 و15")}
+if(w==1)A("صيام الاثنين","نافلة","يوم وُلد فيه النبي ﷺ وأُنزل عليه فيه الوحي");
+if(w==4)A("صيام الخميس","نافلة","تُعرض فيه الأعمال على الله");
+if(h&&h.m==8&&!o.length)A("صيام شعبان","نافلة","كان النبي ﷺ يُكثر من الصيام في شعبان");
+return o}
+const chs=x=>`<span class="ch ${CC[x.ty]}">${x.ty}</span>`,ftx=a=>a.length?a.map(x=>`<b>${x.t}</b> ${chs(x)}`).join(" · "):'<span class="meta">لا يوجد صيام مسنون</span>';
+function ramIn(n){const h=hij(n);if(!h)return"";if(h.m==9)return"🌙 رمضان مبارك — اليوم "+h.d;for(let i=1;i<=400;i++){const x=hij(addD(n,i));if(x&&x.m==9&&x.d==1)return"⏳ رمضان بعد "+i+" يوم"}return""}
+function dateUp(){const n=new Date(),h=hij(n);$("dt").innerHTML=`<div class="dn">اليوم ${DF[n.getDay()]}</div><div class="dd"><span>📅 ${n.getDate()} ${GM[n.getMonth()]} ${n.getFullYear()} م</span>${h?`<span>🌙 ${h.d} ${HM[h.m-1]} ${h.y} هـ</span>`:""}</div>`}
+function fastUp(){const n=new Date(),a=fastOf(n),b=fastOf(addD(n,1)),ok=x=>x.ty!="يحرم",hh=hij(n);RMON=!!(hh&&hh.m==9);let nx="";
+if(!a.some(ok)&&!b.some(ok))for(let i=2;i<=14;i++){const m=addD(n,i),x=fastOf(m).filter(ok);if(x.length){nx=`الأقرب: ${DF[m.getDay()]} (بعد ${i} أيام) — ${x[0].t}`;break}}
+$("fs").innerHTML=`<div class="fsb"><div class="t"><b>🌙 تذكير الصيام</b><span class="meta">${ramIn(n)}</span></div><div>اليوم: ${ftx(a)}</div><div>بكرة: ${ftx(b)}</div>${RMON?'<div class="tip" id="rmt"></div>':""}${RMON&&hh.d>=21?'<div class="tip">✨ العشر الأواخر — اجتهد في القيام والدعاء وتحرَّ ليلة القدر</div>':""}${b.some(ok)?'<div class="tip">🔔 بكرة صيام — انوِ الصيام من الليل</div>':""}${nx?`<div class="meta">${nx}</div>`:""}<div class="meta">اضغط لعرض الأيام القادمة ‹</div></div>`}
+$("fs").onclick=()=>{if(D.me)pgPush({t:"fs"})};
+/* ===== مواقيت الصلاة (الهيئة المصرية: فجر 19.5° / عشاء 17.5°) ===== */
+const CITIES=[["القاهرة",30.0444,31.2357],["الجيزة",30.0131,31.2089],["الإسكندرية",31.2001,29.9187],["بورسعيد",31.2653,32.3019],["السويس",29.9668,32.5498],["الإسماعيلية",30.5965,32.2715],["دمياط",31.4175,31.8144],["المنصورة",31.0409,31.3785],["طنطا",30.7865,31.0004],["الزقازيق",30.5877,31.502],["بنها",30.466,31.1848],["شبين الكوم",30.5579,31.0094],["دمنهور",31.0341,30.4682],["كفر الشيخ",31.1107,30.9388],["الفيوم",29.3084,30.8428],["بني سويف",29.0661,31.0994],["المنيا",28.1099,30.7503],["أسيوط",27.1809,31.1837],["سوهاج",26.5591,31.6948],["قنا",26.1551,32.716],["الأقصر",25.6872,32.6396],["أسوان",24.0889,32.8998],["الغردقة",27.2579,33.8116],["شرم الشيخ",27.9158,34.33],["مرسى مطروح",31.3543,27.2373]];
+let LOC=null;try{LOC=JSON.parse(localStorage.getItem("rf_loc"))}catch(e){}
+let AUTO=false;try{AUTO=localStorage.getItem("rf_auto")==="1"}catch(e){}
+let NT=false;try{NT=localStorage.getItem("rf_nt")==="1"}catch(e){}
+let PTC=null,RMON=false;const NFD={};
+const rad=Math.PI/180,sinD=x=>Math.sin(x*rad),cosD=x=>Math.cos(x*rad),tanD=x=>Math.tan(x*rad),asinD=x=>Math.asin(x)/rad,acosD=x=>Math.acos(x)/rad,atan2D=(y,x)=>Math.atan2(y,x)/rad,acotD=x=>Math.atan(1/x)/rad,fa=a=>((a%360)+360)%360,fh=a=>((a%24)+24)%24;
+function sunP(jd){const d=jd-2451545,g=fa(357.529+.98560028*d),q=fa(280.459+.98564736*d),L=fa(q+1.915*sinD(g)+.02*sinD(2*g)),e=23.439-3.6e-7*d,ra=fh(atan2D(cosD(e)*sinD(L),cosD(L))/15);return{dc:asinD(sinD(e)*sinD(L)),eq:q/15-ra}}
+function jdOf(y,m,d){if(m<=2){y--;m+=12}const A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5}
+function ptimes(date,la,lo){const Y=date.getFullYear(),M=date.getMonth(),Dd=date.getDate(),tz=-new Date(Y,M,Dd,12).getTimezoneOffset()/60,jd=jdOf(Y,M+1,Dd)-lo/360;
+const mid=t=>fh(12-sunP(jd+t).eq),ang=(a,t,ccw)=>{const dc=sunP(jd+t).dc,x=(-sinD(a)-sinD(dc)*sinD(la))/(cosD(dc)*cosD(la)),h=acosD(Math.max(-1,Math.min(1,x)))/15;return mid(t)+(ccw?-h:h)},asr=t=>{const dc=sunP(jd+t).dc;return ang(-acotD(1+tanD(Math.abs(la-dc))),t)};
+let T={fajr:5,sunrise:6,dhuhr:12,asr:13,maghrib:18,isha:18};
+for(let i=0;i<2;i++)T={fajr:ang(19.5,T.fajr/24,1),sunrise:ang(.833,T.sunrise/24,1),dhuhr:mid(T.dhuhr/24),asr:asr(T.asr/24),maghrib:ang(.833,T.maghrib/24),isha:ang(17.5,T.isha/24)};
+const o=tz-lo/15,b=new Date(Y,M,Dd).getTime(),R={};for(const k in T)R[k]=new Date(Math.round((b+(T[k]+o)*36e5)/6e4)*6e4);return R}
+function ptoday(){const n=new Date(),l=LOC||{la:30.0444,lo:31.2357},k=dayKey(n)+l.la+l.lo;if(!PTC||PTC.k!=k)PTC={k,t:ptimes(n,l.la,l.lo)};return PTC.t}
+const f12=d=>{const h=d.getHours(),m=String(d.getMinutes()).padStart(2,"0");return(h%12||12)+":"+m+" "+(h<12?"ص":"م")},hms=ms=>{ms=Math.max(0,Math.floor(ms/1000));return Math.floor(ms/3600)+":"+String(Math.floor(ms%3600/60)).padStart(2,"0")+":"+String(ms%60).padStart(2,"0")};
+function autoFajr(){if(!AUTO)return;try{const t=ptoday().fajr;D.fajr=String(t.getHours()).padStart(2,"0")+":"+String(t.getMinutes()).padStart(2,"0");S();const f=$("fj");if(f)f.value=D.fajr}catch(e){}}
+function setLoc(l){LOC=l;try{localStorage.setItem("rf_loc",JSON.stringify(l))}catch(e){}PTC=null;autoFajr();DK=null;tick();render()}
+function ptPage(){const T=ptoday(),n=new Date(),L=LOC||{n:"القاهرة (افتراضي)"},N=[["fajr","الفجر"],["sunrise","الشروق"],["dhuhr","الظهر"],["asr","العصر"],["maghrib","المغرب"],["isha","العشاء"]],nx=N.find(x=>T[x[0]]>n);
+return`<div class="card"><b>📍 ${esc(L.n)}</b><div class="meta">حساب الهيئة المصرية العامة للمساحة (فجر 19.5° · عشاء 17.5°). قد يختلف بضع دقائق عن التقويم الرسمي، فراجعه أول مرة.</div><select id="ptc" style="margin-top:8px"><option value="">اختر المدينة…</option>${CITIES.map((c,i)=>`<option value="${i}" ${LOC&&LOC.i===i?"selected":""}>${c[0]}</option>`).join("")}</select><button id="ptg" class="alt" style="width:100%;margin-top:8px">📍 استخدم موقعي الحالي</button></div>
+<div class="card">${N.map(x=>`<div class="p" style="padding:6px 0;${nx&&nx[0]==x[0]?"font-weight:700;color:var(--gold)":""}"><span style="flex:1">${x[1]}${nx&&nx[0]==x[0]?" ‹ الجاية":""}</span><span dir="ltr">${f12(T[x[0]])}</span></div>`).join("")}</div>
+<div class="card"><button id="pta" style="width:100%" class="${AUTO?"":"alt"}">${AUTO?"✅ ضبط وقت الفجر تلقائيًا: شغّال":"⏱ فعّل ضبط وقت الفجر تلقائيًا"}</button></div>`}
+function rmTick(n){if(!RMON)return;const e=$("rmt");if(!e)return;const T=ptoday();e.textContent=n<T.fajr?"⏳ باقي على الإمساك "+hms(T.fajr-n):n<T.maghrib?"⏳ باقي على الإفطار "+hms(T.maghrib-n):"🍽 بالهنا والشفا — تقبّل الله صيامكم"}
+/* ===== تنبيهات ===== */
+function notif(t,b,tag){try{if(!NT||Notification.permission!="granted")return;navigator.serviceWorker.ready.then(r=>r.showNotification(t,{body:b,icon:"icon-192.png",tag,dir:"rtl",lang:"ar"})).catch(()=>{})}catch(e){}}
+function ntTick(n){if(!NT)return;const dk=dayKey(n),[h,m]=D.fajr.split(":").map(Number);
+if(n.getHours()==h&&n.getMinutes()==m&&NFD.f!=dk){NFD.f=dk;notif("🕌 حان وقت الفجر","«ركعتا الفجر خير من الدنيا وما فيها»","fj")}
+if(n.getHours()==21&&n.getMinutes()==0&&NFD.s!=dk){NFD.s=dk;const b=fastOf(addD(n,1)).filter(x=>x.ty!="يحرم");if(b.length)notif("🌙 بكرة صيام",b[0].t+" — انوِ الصيام من الليل","fs")}
+if(RMON&&NFD.i!=dk){const T=ptoday();if(n>=T.maghrib&&n-T.maghrib<6e4){NFD.i=dk;notif("🌙 أذان المغرب","اللهم لك صمت وعلى رزقك أفطرت","if")}}}
+/* ===== مرفقات الشات ===== */
+function msgH(m){const u=m.url||m.md,ok=typeof u=="string"&&(m.url?/^https:\/\/(firebasestorage\.googleapis\.com|[\w-]+\.firebasestorage\.app)\//.test(u):/^data:(image|audio|application|text|video)\//.test(u));let b="";
+if(ok&&m.k=="img")b=`<img class="mi" src="${u}">`;else if(ok&&m.k=="aud")b=`<audio controls preload="none" src="${u}"></audio>`;else if(ok&&m.k=="file")b=`<a class="mf" download="${esc(m.fn||"file")}" href="${u}">📎 ${esc(m.fn||"ملف")} <span class="meta">(${Math.ceil((m.sz||0)/1024)} ك.ب)</span></a>`;
+return`<div class="m"><b>${esc(m.n)}</b>:${m.t?" "+esc(m.t):""}${b?"<br>"+b:""}</div>`}
+function sendMedia(gid,k,md,fn,sz,url){const m={id:id(),g:gid,n:D.me.n,t:"",ts:Date.now(),u:UID||"",k,fn:fn||"",sz:sz||0};if(url)m.url=url;else m.md=md;(D.msgs[gid]=D.msgs[gid]||[]).push(m);put("msgs",m);render()}
+function imgFit(f,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let M=900,q=.7,u="";for(let t=0;t<4;t++){const s=Math.min(1,M/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);u=c.toDataURL("image/jpeg",q);if(u.length<450000)break;M*=.75;q-=.1}cb(u.length<700000?u:null)};im.onerror=()=>cb(null);im.src=r.result};r.readAsDataURL(f)}
+let CG=null;function pick(gid,acc){if(!gid)return;CG=gid;const f=$("gfi");f.accept=acc;f.value="";f.click()}
+const STO=()=>!!(EXT.bucket&&window.firebase&&firebase.storage&&fdb&&UID);
+function upBlob(gid,blob,name,ct){toast("⏳ جارٍ الرفع…");const nm=id()+"-"+String(name||"f").replace(/[^\w.\-\u0600-\u06FF]/g,"_").slice(-60);return firebase.storage().ref("chat/"+gid+"/"+nm).put(blob,{contentType:ct||blob.type||"application/octet-stream"}).then(r=>r.ref.getDownloadURL())}
+function imgBlob(f,max,q,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);c.toBlob(b=>cb(b),"image/jpeg",q)};im.onerror=()=>cb(null);im.src=r.result};r.readAsDataURL(f)}
+$("gfi").onchange=e=>{const f=e.target.files[0],gid=CG;if(!f||!gid)return;const bad=()=>toast("⚠️ تعذّر الرفع");
+if(STO()){
+if(f.type.indexOf("image/")==0){imgBlob(f,1600,.8,b=>{if(!b)return bad();upBlob(gid,b,f.name.replace(/\.\w+$/,"")+".jpg","image/jpeg").then(u=>sendMedia(gid,"img",null,f.name,b.size,u)).catch(bad)});return}
+if(f.size>15*1024*1024)return toast("⚠️ الملف أكبر من 15 م.ب");
+upBlob(gid,f,f.name,f.type).then(u=>sendMedia(gid,"file",null,f.name,f.size,u)).catch(bad);return}
+if(f.type.indexOf("image/")==0){imgFit(f,u=>u?sendMedia(gid,"img",u,f.name,Math.round(u.length*.75)):toast("⚠️ تعذّر تجهيز الصورة"));return}
+if(f.size>450*1024)return toast("⚠️ الملف أكبر من 450 ك.ب");
+const r=new FileReader();r.onload=()=>sendMedia(gid,"file",r.result,f.name,f.size);r.readAsDataURL(f)};
+let REC=null;
+async function recStart(gid){if(REC||!gid)return;if(!navigator.mediaDevices||!window.MediaRecorder)return toast("جهازك لا يدعم التسجيل");
+try{const st=await navigator.mediaDevices.getUserMedia({audio:true});let mt="";for(const t of["audio/webm;codecs=opus","audio/mp4","audio/webm"])if(MediaRecorder.isTypeSupported(t)){mt=t;break}
+const mr=new MediaRecorder(st,mt?{mimeType:mt,audioBitsPerSecond:24000}:{audioBitsPerSecond:24000}),ch=[];mr.ondataavailable=e=>{if(e.data.size)ch.push(e.data)};
+REC={mr,gid,t0:Date.now(),send:false,iv:null};
+mr.onstop=()=>{const R=REC;clearInterval(R.iv);st.getTracks().forEach(t=>t.stop());REC=null;$("rec").style.display="none";if(!R.send)return;const bl=new Blob(ch,{type:mr.mimeType||"audio/webm"});if(STO()){upBlob(R.gid,bl,"voice."+(bl.type.indexOf("mp4")>0?"m4a":"webm"),bl.type.split(";")[0]).then(u=>sendMedia(R.gid,"aud",null,"",bl.size,u)).catch(()=>toast("⚠️ تعذّر الرفع"));return}if(bl.size>600*1024)return toast("⚠️ التسجيل طويل");const r=new FileReader();r.onload=()=>sendMedia(R.gid,"aud",r.result,"",bl.size);r.readAsDataURL(bl)};
+mr.start();$("rec").style.display="flex";REC.iv=setInterval(()=>{const q=Math.floor((Date.now()-REC.t0)/1000);$("rect").textContent="⏺ "+Math.floor(q/60)+":"+String(q%60).padStart(2,"0");if(q>=(STO()?300:90)){REC.send=true;mr.stop()}},250)}catch(e){toast("🎤 لازم تسمح بالميكروفون")}}
+$("recs").onclick=()=>{if(REC){REC.send=true;REC.mr.stop()}};$("recx").onclick=()=>{if(REC)REC.mr.stop()};
+document.addEventListener("click",e=>{const i=e.target&&e.target.closest&&e.target.closest("img.mi");if(!i)return;const d=document.createElement("div");d.style.cssText="position:fixed;inset:0;z-index:50;background:#000e;display:flex;align-items:center;justify-content:center;padding:10px";d.innerHTML=`<img src="${i.src}" style="max-width:100%;max-height:100%;border-radius:8px">`;d.onclick=()=>d.remove();document.body.append(d)});
+/* ===== إعدادات Firebase الإضافية (املأها بعد التفعيل — شوف دليل الإعداد) ===== */
+const EXT={vapid:"",bucket:""};
+let PTK=null;
+const pushOn=()=>!!(EXT.vapid&&window.firebase&&firebase.messaging&&firebase.messaging.isSupported&&firebase.messaging.isSupported()&&"serviceWorker" in navigator&&"Notification" in window&&fdb&&UID);
+async function pushReg(){if(!pushOn()||Notification.permission!="granted")return;try{const reg=await navigator.serviceWorker.ready;PTK=await firebase.messaging().getToken({vapidKey:EXT.vapid,serviceWorkerRegistration:reg});pushSync()}catch(e){}}
+function pushSync(){if(!NT||!PTK||!fdb||!UID)return;try{const T=ptoday(),hm=d=>String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");fdb.collection("tokens").doc(PTK).set({uid:UID,tk:PTK,fajr:D.fajr,mag:hm(T.maghrib),sec:D.me?D.me.s:"",f:1,s:1,i:1,ho:HOFF,tz:Intl.DateTimeFormat().resolvedOptions().timeZone||"",upd:Date.now()}).catch(()=>{})}catch(e){}}
+function pushOff(){try{if(PTK&&fdb)fdb.collection("tokens").doc(PTK).delete().catch(()=>{});if(window.firebase&&firebase.messaging)firebase.messaging().deleteToken().catch(()=>{})}catch(e){}PTK=null}
+/* ===== تلاوة الفتح ===== */
+const QA=["fajr.mp3","https://cdn.islamic.network/quran/audio/128/ar.alafasy/2107.mp3","https://cdn.islamic.network/quran/audio/64/ar.alafasy/2107.mp3","https://everyayah.com/data/Alafasy_128kbps/017078.mp3"];
+let SND=true;try{SND=localStorage.getItem("rf_snd")!=="0"}catch(e){}
+let QAU=null,QI=0,QDONE=false,QT=false;
+function qgo(){const p=QAU.play();if(p&&p.then)p.then(()=>{QDONE=true;const h=$("qh");if(h)h.style.display="none";if(QT){QT=false;toast("✅ التلاوة شغّالة")}}).catch(e=>{if(e&&e.name=="NotAllowedError"){const h=$("qh");if(h)h.style.display="block";if(QT){QT=false;toast("🔊 اضغط على الشاشة مرة تانية لتشغيل الصوت")}}})}
+function qtry(){if(!SND||QDONE)return;if(!QAU){QAU=new Audio();QAU.preload="auto";QAU.onerror=()=>{if(++QI<QA.length){QAU.src=QA[QI];qgo()}else{QDONE=true;if(QT){QT=false;toast("⚠️ الآية ما اشتغلتش: ارفع ملف fajr.mp3 على GitHub أو تأكد من النت")}}};QAU.src=QA[0]}qgo()}
+function qtest(){if(!SND){SND=true;try{localStorage.setItem("rf_snd","1")}catch(e){}}QT=true;QDONE=false;QI=0;if(QAU){QAU.pause();QAU.src=QA[0]}qtry()}
+["click","touchend","keydown"].forEach(ev=>document.addEventListener(ev,()=>qtry(),{passive:true}));
+function cyc(){return ws(new Date())}
+function cnt(p){const[k]=cyc();return(p.days[k]||[]).filter(x=>x==1).length}
 function isOwn(g){return !g.owner||g.owner==D.me.id}
 function canE(p){const g=p.gid&&D.groups.find(x=>x.id==p.gid);return !p.by||p.by==D.me.id||(g&&isOwn(g))}
-function card(p){const[k,ti]=cyc(),d=p.days[k]||[],pr=!!d[ti],ed=canE(p),W=p.sec=="f",ad=p.addr||(p.bld?`إسكان ${p.bld} · دور ${p.floor} · غرفة ${p.room}`:"");
-return`<div class="card"><div class="p"><div class="av">${p.photo?`<img src="${p.photo}">`:esc(p.name[0]||"؟")}</div><div style="flex:1"><b>${esc(p.name)}</b> <span class="fl ${pr?"g":"r"}">${pr?(W?"🟢 صلّت الفجر":"🟢 صلّى الفجر"):(W?"🔴 لم تصلِّ بعد":"🔴 لم يصلِّ بعد")}</span><div class="meta">${ad?"📍 "+esc(ad):""}${p.tel?` · 📞 <a href="tel:${esc(p.tel)}">${esc(p.tel)}</a>`:""}</div></div><button class="dot ${p.here?"g":"r"}" data-h="${p.id}" title="${p.here?(W?"موجودة في المدينة":"موجود في المدينة"):"في البيت"}"></button></div>
-<div class="meta">${p.here?(W?"🟢 موجودة في المدينة":"🟢 موجود في المدينة"):"🔴 في البيت"}</div>
-<div class="days">${DN.map((n,i)=>`<button class="d ${d[i]?"g":""} ${i==ti?"f":""}" data-p="${p.id}" data-i="${i}" style="padding:4px 0">${n}</button>`).join("")}</div>
-<div class="sc">🕌 صليت <b>${cnt(p)}</b> فجر من 7 في هذا الأسبوع${streak(p)>1?` · 🔥 ${streak(p)} يوم متتالي`:""}${tot(p)>=40?" · 🏅 وسام 40 فجر":""}</div><div class="row" style="justify-content:flex-start;margin-top:6px"><button class="alt" data-w="${p.id}">📞 ${W?"صحّيها":"صحّيه"} (${(p.wk||[]).length})</button>${ed?`<button class="alt" data-e="${p.id}">✏️ تعديل</button><button class="alt" data-x="${p.id}">🗑 حذف</button>`:""}</div></div>`}
-function list(sec,sup,gid){const L=D.people.filter(p=>p.sec==sec&&(p.gid||"")==(gid||""));return L.length?L.map(card).join(""):`<div class="meta">لا يوجد أحد بعد</div>`}
+function nrm(p,k){return p.days[k]=(p.days[k]||[]).concat([0,0,0,0,0,0,0]).slice(0,7)}
+function avH(p){return p.photo?`<img src="${p.photo}">`:esc((p.name||"؟")[0]||"؟")}
+function img120(f,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=c.height=120;const x=c.getContext("2d"),m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,120,120);cb(c.toDataURL("image/jpeg",.7))};im.onerror=()=>cb(null);im.src=r.result};r.readAsDataURL(f)}
+function row(p){const[k,ti]=cyc(),v=(p.days[k]||[])[ti],t=streak(p);
+return`<div class="card rw" data-r="${p.id}"><div class="p"><div class="av">${avH(p)}</div><div style="flex:1;min-width:0"><b>${esc(p.name)}</b><div class="meta">🕌 ${cnt(p)}/7 هذا الأسبوع${t>1?` · 🔥 ${t}`:""}${p.here?"":" · 🔴 في البيت"}</div></div><span class="lamp ${v==1?"g":v==-1?"r":""}"></span><span class="chv">‹</span></div></div>`}
+function list(sec,sup,gid){const L=D.people.filter(p=>p.sec==sec&&(p.gid||"")==(gid||""));return L.length?L.map(row).join(""):`<div class="meta">لا يوجد أحد بعد</div>`}
 function ind(){const s=D.me.s;
-let h=secBar()+`<div class="ban">🌟 الأفراد (غير المنضمين لمجموعة) — قسم ${SN[s]}<br>كل فجر بيبدأ يومك بنور ☀️</div><h3>👥 الأفراد — ${SN[s]} (${D.people.filter(p=>p.sec==s&&!p.gid).length})</h3>${list(s,0)}`;
-h+=`<button id="add" style="width:100%">➕ تسجيل ${s=="k"?"ابن/ابنة":"جديد"}</button>`;
-if(form==1)h+=formH();
-return h}
-function editP(p){menuShow(`<div class="tx"><h3>✏️ تعديل البيانات</h3><input id="en" value="${esc(p.name)}" placeholder="الاسم الثلاثي"><input id="ea" value="${esc(p.addr||"")}" placeholder="العنوان (اختياري)" style="margin-top:6px"><input id="et" type="tel" value="${esc(p.tel||"")}" placeholder="رقم التليفون (اختياري)" style="margin-top:6px"><label class="meta">تغيير الصورة (اختياري)<input id="ep" type="file" accept="image/*"></label></div><button id="es">💾 حفظ التعديل</button><button id="ec">إلغاء</button>`);
-$("ec").onclick=menuClose;
-$("es").onclick=()=>{const n=$("en").value.trim();if(!n)return toast("اكتب الاسم");const f=$("ep").files[0];
-const fin=ph=>{p.name=n;p.addr=$("ea").value.trim();p.tel=$("et").value.trim();if(ph!==null)p.photo=ph;put("people",p);menuClose();toast("✅ تم حفظ التعديل");render()};
-if(!f)return fin(null);const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=c.height=120;const x=c.getContext("2d"),m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,120,120);fin(c.toDataURL("image/jpeg",.7))};im.src=r.result};r.readAsDataURL(f)}}
-function bind(){const NO=()=>toast("🔒 مش من صلاحياتك");
-document.querySelectorAll("[data-h]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.h);if(!canE(p))return NO();p.here=!p.here;put("people",p);render()});
-document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.p);if(!canE(p))return NO();const[k]=cyc(),i=b.dataset.i;p.days[k]=p.days[k]||[0,0,0,0,0,0,0];p.days[k][i]=p.days[k][i]?0:1;put("people",p);if(p.days[k][i])toast(["ما شاء الله 🎉","بارك الله فيك 🌟",G("فجر جديد يا بطل 💪","فجر جديد يا بطلة 💪")][Math.floor(Math.random()*3)]);render()});
-document.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent="⚠️ اضغط للتأكيد";return}const i=b.dataset.x;D.people=D.people.filter(x=>x.id!=i);if(DB)DB.collection("people").doc(i).delete().catch(()=>{});S();render()});
-document.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.e);if(!p||!canE(p))return NO();editP(p)});
-const a=$("add");if(a)a.onclick=()=>{form=1;render()};
-const sv=$("sv");if(sv)sv.onclick=()=>{const n=$("fn").value.trim();if(!n)return;const f=$("fp").files[0];const fin=ph=>{const p={id:id(),sec:D.me.s,name:n,addr:$("fa").value.trim(),tel:$("ft").value.trim(),photo:ph,here:true,days:{},wk:[],gid:gsel||"",by:D.me.id};D.people.push(p);put("people",p);form=null;render()};
-if(!f)return fin("");const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=c.height=120;const x=c.getContext("2d"),m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,120,120);fin(c.toDataURL("image/jpeg",.7))};im.src=r.result};r.readAsDataURL(f)}}
+return secBar()+`<div class="ban">🌟 الأفراد (غير المنضمين لمجموعة) — قسم ${SN[s]}<br>كل فجر بيبدأ يومك بنور ☀️</div><h3>👥 الأفراد — ${SN[s]} (${D.people.filter(p=>p.sec==s&&!p.gid).length})</h3>${list(s,0)}<button id="add" style="width:100%">➕ تسجيل ${s=="k"?"ابن/ابنة":"جديد"}</button>`}
+const PSEL={};
+const wkN=(p,dk)=>(p.wk||[]).filter(x=>String(x).startsWith(dk+"|")).length;
+function dv(p,d){const[k,i]=ws(d);return(p.days[k]||[])[i]||0}
+function stat30(p){const n=new Date();let y=0,no=0,u=0,sq="";for(let i=29;i>=0;i--){const v=dv(p,addD(n,-i));if(v==1)y++;else if(v==-1)no++;else u++;sq+=`<span class="hm ${v==1?"g":v==-1?"rr":""}"></span>`}
+let best=0,c=0;for(let i=364;i>=0;i--){if(dv(p,addD(n,-i))==1){c++;best=Math.max(best,c)}else c=0}
+return`<div class="card"><b>📊 آخر 30 يوم</b><div class="hmw">${sq}</div><div class="meta">🟢 ${y} · 🔴 ${no} · ⚪ ${u} — نسبة الالتزام ${Math.round(y/30*100)}٪ · 🏆 أطول سلسلة ${best} يوم</div></div>`}
+function pForm(p){const[k,ti]=cyc(),d=p.days[k]||[],v=d[ti]||0,ed=canE(p),W=p.sec=="f",K=p.sec=="k",n=new Date(),h=hij(n),g=p.gid&&D.groups.find(x=>x.id==p.gid),
+si=PSEL[p.id]==null?ti:PSEL[p.id],sd=addD(n,si-ti),sv=d[si]||0,wn=wkN(p,dayKey(n)),
+ad=p.addr||(p.bld?`إسكان ${p.bld} · دور ${p.floor} · غرفة ${p.room}`:""),
+q=K?"هل صلّى فجر اليوم؟":W?"هل صليتِ فجر اليوم؟":"هل صليت فجر اليوم؟",
+sx=x=>x==1?(W?"🟢 صلّت الفجر":"🟢 صلّى الفجر"):x==-1?(W?"🔴 لم تصلِّ الفجر":"🔴 لم يصلِّ الفجر"):"⚪ لم تتم الإجابة",
+stx=sx(v);
+return`<div class="card"><div class="p"><div class="av" style="width:72px;height:72px;font-size:30px">${avH(p)}</div><div style="flex:1;min-width:0"><b style="font-size:19px">${esc(p.name)}</b><div class="meta">${SN[p.sec]}${g?" · 👥 "+esc(g.name):""}</div><div class="meta">${ad?"📍 "+esc(ad):""}${p.tel?` · 📞 <a href="tel:${esc(p.tel)}">${esc(p.tel)}</a>`:""}</div></div></div></div>
+<div class="card tdy"><div class="tdh">📅 النهارده <b>${DF[n.getDay()]}</b> — ${n.getDate()} ${GM[n.getMonth()]}${h?" · "+h.d+" "+HM[h.m-1]+" هـ":""}</div><div class="tq">${q}</div><div class="lr"><span class="lamp big ${v==1?"g":v==-1?"r":""}"></span>${ed?`<div class="ab"><button class="y ${v==1?"sel":"alt"}" data-q="1" data-id="${p.id}">✅ نعم</button><button class="n ${v==-1?"sel":"alt"}" data-q="-1" data-id="${p.id}">❌ لأ</button></div>`:`<b>${stx}</b>`}</div><div class="meta" style="margin-top:6px">${ed?stx+" · اضغط نفس الزر تاني لإلغاء الإجابة":""}</div></div>
+<div class="card"><b>🗓 أيام الأسبوع</b> <span class="meta">(اضغط يوم لعرض تفاصيله)</span><div class="days">${DN.map((x,i)=>`<button class="d ${d[i]==1?"g":d[i]==-1?"rr":""} ${i==ti?"f":""} ${i==si?"sl":""}" data-p="${p.id}" data-i="${i}">${x}</button>`).join("")}</div><div class="meta" style="margin-top:6px">🟢 تم · 🔴 لم يتم · ⚪ بدون إجابة</div></div>
+<div class="card"><b>🔎 ${DF[sd.getDay()]} ${sd.getDate()} ${GM[sd.getMonth()]}${si==ti?" (اليوم)":""}</b><div class="sc">الحالة: ${si>ti?"⏳ لسه ما جاش":sx(sv)}</div><div class="sc">📞 عدد مرات التصحية: <b>${si>ti?0:wkN(p,dayKey(sd))}</b></div>${ed&&si<ti?`<div class="ab" style="margin-top:8px"><button class="y ${sv==1?"sel":"alt"}" data-q="1" data-d="${si}" data-id="${p.id}">✅ صلّى</button><button class="n ${sv==-1?"sel":"alt"}" data-q="-1" data-d="${si}" data-id="${p.id}">❌ لم يصلِّ</button></div>`:""}</div>
+<div class="card"><div class="sc">🕌 صليت <b>${cnt(p)}</b> فجر من 7 في هذا الأسبوع${streak(p)>1?` · 🔥 ${streak(p)} يوم متتالي`:""}${tot(p)>=40?" · 🏅 وسام 40 فجر":""}</div></div>
+${stat30(p)}
+<div class="card"><button class="alt" data-h="${p.id}" style="width:100%">${p.here?(W?"🟢 موجودة في المدينة":"🟢 موجود في المدينة"):"🔴 في البيت"} (اضغط للتغيير)</button><div class="row" style="justify-content:flex-start;margin-top:8px"><button class="alt" data-w="${p.id}">📞 ${W?"صحّيها":"صحّيه"} اليوم (${wn})</button>${ed?`<button class="alt" data-e="${p.id}">✏️ تعديل</button><button class="alt" data-x="${p.id}">🗑 حذف</button>`:""}</div></div>`}
+function eForm(p){return`<div class="card"><input id="en" value="${esc(p.name)}" placeholder="الاسم الثلاثي"><input id="ea" value="${esc(p.addr||"")}" placeholder="العنوان (اختياري)" style="margin-top:6px"><input id="et" type="tel" value="${esc(p.tel||"")}" placeholder="رقم التليفون (اختياري)" style="margin-top:6px"><label class="meta">تغيير الصورة (اختياري)<input id="ep" type="file" accept="image/*"></label><button id="es" data-id="${p.id}" style="width:100%;margin-top:8px">💾 حفظ التعديل</button><button class="alt" data-back="1" style="width:100%;margin-top:6px">إلغاء</button></div>`}
+function nForm(o){return`<div class="card"><input id="fn" placeholder="الاسم الثلاثي"><input id="fa" placeholder="العنوان (اختياري)" style="margin-top:6px"><input id="ft" type="tel" placeholder="رقم التليفون (اختياري)" style="margin-top:6px"><label class="meta">الصورة الشخصية<input id="fp" type="file" accept="image/*"></label><button id="sv" data-g="${o.gid||""}" style="width:100%;margin-top:8px">💾 حفظ</button><button class="alt" data-back="1" style="width:100%;margin-top:6px">إلغاء</button></div>`}
+function ngForm(){const s=D.me.s;return`<div class="card"><input id="gn" placeholder="اسم المجموعة"><input id="gs" placeholder="${s=="f"?"اسم المشرفة":"اسم المشرف"}" style="margin-top:6px"><label class="meta">صورة المجموعة<input id="gp" type="file" accept="image/*"></label><button id="gv" style="width:100%;margin-top:8px">💾 حفظ</button><button class="alt" data-back="1" style="width:100%;margin-top:6px">إلغاء</button></div>`}
+function gPage(g){const ms=D.msgs[g.id]||[],ow=isOwn(g);
+return`<div class="card"><div class="p"><div class="av">${g.photo?`<img src="${g.photo}">`:"👥"}</div><div><b>${esc(g.name)}</b><div class="meta">⭐ ${g.sec=="f"?"المشرفة":"المشرف"}: ${esc(g.sup)}${ow?` · كود الدخول: <b>${g.code}</b>`:""}</div></div></div><div class="chat" id="ch">${ms.slice(-100).map(msgH).join("")||'<div class="meta">ابدأ المحادثة 👋</div>'}</div><div class="row" style="margin:0;flex-wrap:nowrap"><input id="mt" placeholder="اكتب رسالة..."><button id="sd" data-g="${g.id}">إرسال</button></div><div class="row" style="margin:6px 0 0;justify-content:flex-start"><button class="alt" id="mbi">🖼 صورة</button><button class="alt" id="mbf">📎 ملف</button><button class="alt" id="mbm">🎤 تسجيل</button></div></div><h3>👥 أعضاء المجموعة (${D.people.filter(p=>p.gid==g.id).length})</h3>${list(g.sec,0,g.id)}${ow?`<button data-add="${g.id}" style="width:100%">➕ ${g.sec=="f"?"تسجيل عضوة":"تسجيل عضو"}</button><button class="alt" data-dg="${g.id}" style="width:100%;margin-top:8px">🗑 حذف المجموعة</button>`:`<div class="meta">🔒 ${g.sec=="f"?"المشرفة وحدها تضيف العضوات وتديرهن":"المشرف وحده يضيف الأعضاء ويديرهم"}</div>`}`}
+function fsPage(){const n=new Date();let h='<div class="meta" style="margin-bottom:8px">حسب التقويم الهجري على جهازك. لو اختلف يوم عن إعلان دار الإفتاء عدّله من القائمة ⋮ ← ضبط التاريخ الهجري.</div>',c=0;
+for(let i=0;i<=45;i++){const m=addD(n,i),a=fastOf(m);if(!a.length)continue;c++;const x=hij(m);
+h+=`<div class="card"><b>${i==0?"اليوم · ":i==1?"بكرة · ":""}${DF[m.getDay()]}</b> <span class="meta">${m.getDate()} ${GM[m.getMonth()]}${x?" · "+x.d+" "+HM[x.m-1]+" "+x.y+" هـ":""}${i>1?" · بعد "+i+" يوم":""}</span>${a.map(y=>`<div style="margin-top:6px"><span class="ch ${CC[y.ty]}">${y.ty}</span> <b>${y.t}</b><div class="meta">${y.s}</div></div>`).join("")}</div>`}
+return h||'<div class="card">لا توجد أيام صيام قادمة</div>'}
+function pgH(o){
+if(o.t=="fs")return{title:"🌙 أيام الصيام القادمة",body:fsPage()};
+if(o.t=="p"){const p=D.people.find(x=>x.id==o.id);return p?{title:esc(p.name),body:pForm(p)}:null}
+if(o.t=="e"){const p=D.people.find(x=>x.id==o.id);return p?{title:"✏️ تعديل البيانات",body:eForm(p)}:null}
+if(o.t=="g"){const g=D.groups.find(x=>x.id==o.id);return g?{title:"👥 "+esc(g.name),body:gPage(g)}:null}
+if(o.t=="n")return{title:"➕ تسجيل جديد",body:nForm(o)};
+if(o.t=="ng")return{title:"➕ إنشاء مجموعة",body:ngForm()};
+if(o.t=="pt")return{title:"🕌 مواقيت الصلاة",body:ptPage()};
+return null}
+/* ===== طبقات الشاشة الكاملة ===== */
+let PG=[],PGH=[];const STAT={n:1,e:1,ng:1};
+function mkPg(sg,html,isNew){const e=document.createElement("div");e.className="pg"+(isNew?" in":"");e.dataset.sg=sg;e.innerHTML=html;return e}
+function drawPG(){const box=$("pgs");if(!box)return;const ae=document.activeElement;let bad=-1,chat=false;
+for(let i=0;i<PG.length;i++){const o=PG[i],sg=JSON.stringify(o);let oe=box.children[i];
+if(oe&&oe.dataset.sg!=sg){while(box.children.length>i)box.lastChild.remove();PGH.length=i;oe=null}
+if(oe&&STAT[o.t])continue;
+const r=pgH(o);if(!r){bad=i;break}
+const html=`<div class="pgt"><button class="pgb" data-back="1" aria-label="رجوع">→</button><div class="pgn">${r.title}</div></div><div class="pgc">${r.body}</div>`;
+if(oe){if(PGH[i]===html)continue;
+if(ae&&ae.id=="mt"&&oe.contains(ae)){const t=document.createElement("div");t.innerHTML=html;const nc=t.querySelector("#ch"),oc=$("ch");if(nc&&oc){oc.innerHTML=nc.innerHTML;oc.scrollTop=oc.scrollHeight}continue}
+const top=oe.querySelector(".pgc").scrollTop,e=mkPg(sg,html,0);oe.replaceWith(e);e.querySelector(".pgc").scrollTop=top;PGH[i]=html;if(o.t=="g")chat=true}
+else{box.append(mkPg(sg,html,1));PGH[i]=html;if(o.t=="g")chat=true}}
+const keep=bad>=0?bad:PG.length;while(box.children.length>keep)box.lastChild.remove();PGH.length=Math.min(PGH.length,keep);
+document.body.style.overflow=keep?"hidden":"";
+if(chat){const c=$("ch");if(c)c.scrollTop=c.scrollHeight}
+if(bad>=0){const n=PG.length-bad;PG.length=bad;try{if(history.state&&history.state.pg>=n)history.go(-n)}catch(e){}}}
+function pgPush(o){PG.push(o);try{history.pushState({pg:PG.length},"")}catch(e){}drawPG();after()}
+function pgBack(){if(!PG.length)return;if(history.state&&history.state.pg)history.back();else{PG.pop();render()}}
+window.addEventListener("popstate",e=>{const n=(e.state&&e.state.pg)||0;if(n>PG.length){try{history.replaceState({pg:PG.length},"")}catch(x){}return}while(PG.length>n)PG.pop();render()});
+function after(){bind();bindG();bw()}
+function bind(){const NO=()=>toast("🔒 مش من صلاحياتك"),Q=s=>document.querySelectorAll(s),P=i=>D.people.find(x=>x.id==i);
+Q("[data-back]").forEach(b=>b.onclick=pgBack);
+Q("[data-r]").forEach(b=>b.onclick=()=>{delete PSEL[b.dataset.r];pgPush({t:"p",id:b.dataset.r})});
+Q("[data-h]").forEach(b=>b.onclick=()=>{const p=P(b.dataset.h);if(!p)return;if(!canE(p))return NO();p.here=!p.here;put("people",p);render()});
+Q("[data-q]").forEach(b=>b.onclick=()=>{const p=P(b.dataset.id);if(!p)return;if(!canE(p))return NO();const[k,ti]=cyc(),di=b.dataset.d==null?ti:+b.dataset.d,a=+b.dataset.q,A=nrm(p,k);A[di]=A[di]==a?0:a;put("people",p);if(A[di]==1){try{navigator.vibrate&&navigator.vibrate(40)}catch(e){}cnt(p)==7?toast("🏆 ما شاء الله — أسبوع كامل!"):toast(["ما شاء الله 🎉","بارك الله فيك 🌟",G("فجر جديد يا بطل 💪","فجر جديد يا بطلة 💪")][Math.floor(Math.random()*3)])}render()});
+Q("[data-p]").forEach(b=>b.onclick=()=>{PSEL[b.dataset.p]=+b.dataset.i;render()});
+Q("[data-x]").forEach(b=>b.onclick=()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent="⚠️ اضغط للتأكيد";return}const i=b.dataset.x;D.people=D.people.filter(x=>x.id!=i);if(DB)DB.collection("people").doc(i).delete().catch(()=>{});S();render()});
+Q("[data-e]").forEach(b=>b.onclick=()=>{const p=P(b.dataset.e);if(!p||!canE(p))return NO();pgPush({t:"e",id:p.id})});
+const a=$("add");if(a)a.onclick=()=>pgPush({t:"n",gid:""});
+Q("[data-add]").forEach(b=>b.onclick=()=>pgPush({t:"n",gid:b.dataset.add}));
+const sv=$("sv");if(sv)sv.onclick=()=>{const n=$("fn").value.trim();if(!n)return toast("اكتب الاسم");const ad=$("fa").value.trim(),tl=$("ft").value.trim(),f=$("fp").files[0],gid=sv.dataset.g||"";if(sv.disabled)return;sv.disabled=true;
+const fin=ph=>{const p={id:id(),sec:D.me.s,name:n,addr:ad,tel:tl,photo:ph||"",here:true,days:{},wk:[],gid,by:D.me.id};D.people.push(p);put("people",p);toast("✅ تم التسجيل");pgBack()};
+if(!f)return fin("");img120(f,fin)};
+const es=$("es");if(es)es.onclick=()=>{const p=P(es.dataset.id);if(!p)return;const n=$("en").value.trim();if(!n)return toast("اكتب الاسم");const ad=$("ea").value.trim(),tl=$("et").value.trim(),f=$("ep").files[0];
+const fin=ph=>{p.name=n;p.addr=ad;p.tel=tl;if(ph)p.photo=ph;put("people",p);toast("✅ تم حفظ التعديل");pgBack()};
+if(!f)return fin(null);img120(f,fin)}}
 function hero(){const s=D.me.s,L=D.people.filter(p=>p.sec==s&&vis(p)).sort((a,b)=>cnt(b)-cnt(a));
 let h=heroTime()?`<div class="ban">${s=="f"?"<b>🏆 بطلات الفجر لهذا الأسبوع</b><br>بارك الله فيكنّ، واصلن!":"<b>🏆 أبطال الفجر لهذا الأسبوع</b><br>بارك الله فيكم، واصلوا!"}</div>`:`<div class="meta" style="margin-bottom:8px">تظهر القائمة تلقائيًا بالتفصيل ليلة الجمعة، وهذه معاينة للترتيب الحالي.</div>`;
 if(!L.length)return h+`<div class="card">سجّل أسماء أولًا</div>`;
 const md=["🥇","🥈","🥉"];h+=`<div class="pod">${L.slice(0,3).map((p,i)=>`<div class="card"><div style="font-size:28px">${md[i]}</div><b>${esc(p.name)}</b><div class="meta">${cnt(p)} / 7 فجر</div></div>`).join("")}</div>`;
 h+=L.slice(3).map((p,i)=>`<div class="card">${i+4}. ${esc(p.name)} — ${cnt(p)} / 7</div>`).join("");return h}
 function grp(){const s=D.me.s;
-if(gsel){const g=D.groups.find(x=>x.id==gsel);if(!g){gsel=null;return grp()}const ms=D.msgs[g.id]||[],ow=isOwn(g);
-return`<button class="alt" id="bk">→ رجوع</button><div class="card"><div class="p"><div class="av">${g.photo?`<img src="${g.photo}">`:"👥"}</div><div><b>${esc(g.name)}</b><div class="meta">⭐ ${g.sec=="f"?"المشرفة":"المشرف"}: ${esc(g.sup)}${ow?` · كود الدخول: <b>${g.code}</b>`:""}</div></div></div><div class="chat" id="ch">${ms.map(m=>`<div class="m"><b>${esc(m.n)}</b>: ${esc(m.t)}</div>`).join("")||'<div class="meta">ابدأ المحادثة 👋</div>'}</div><div class="row" style="margin:0"><input id="mt" placeholder="اكتب رسالة..."><button id="sd">إرسال</button></div></div><h3>👥 أعضاء المجموعة (${D.people.filter(p=>p.gid==g.id).length})</h3>${list(g.sec,0,g.id)}${ow?`<button id="add" style="width:100%">➕ ${g.sec=="f"?"تسجيل عضوة":"تسجيل عضو"}</button>${form==1?formH():""}<button class="alt" id="dg" style="width:100%;margin-top:8px">🗑 حذف المجموعة</button>`:`<div class="meta">🔒 ${g.sec=="f"?"المشرفة وحدها تضيف العضوات وتديرهن":"المشرف وحده يضيف الأعضاء ويديرهم"}</div>`}`}
 let h=secBar()+`<h3>👥 مجموعات ${SN[s]}</h3>`;if(ADM)h+='<div class="ban">👑 وضع المؤسس: تشوف كل المجموعات للدعم والمتابعة</div>';h+='<div class="row" style="margin:0 0 10px"><input id="jc2" placeholder="🔑 عندك كود مجموعة؟ اكتبه هنا"><button id="jb2">انضم</button></div>';const L=D.groups.filter(g=>(g.sec==s||ADM)&&visG(g));
 h+=L.map(g=>{const j=D.joined.includes(g.id)||ADM||g.owner==D.me.id;return`<div class="card p"><div class="av">${g.photo?`<img src="${g.photo}">`:"👥"}</div><div><b>${esc(g.name)}</b><div class="meta">${g.sec=="f"?"المشرفة":"المشرف"}: ${esc(g.sup)}${j?"":" · 🔒 المحتوى للأعضاء فقط"}</div></div>${j?`<button data-o="${g.id}" style="margin-inline-start:auto">فتح</button>`:`<button class="alt" data-j="${g.id}" style="margin-inline-start:auto">انضمام</button>`}</div>`}).join("")||'<div class="meta">🔒 ما انضممتش لأي مجموعة بعد — اكتب الكود اللي مع '+(s=='f'?'المشرفة':'المشرف')+' فوق</div>';
-h+=`<button id="ng" style="width:100%">➕ إنشاء مجموعة</button>`;
-if(form=="g")h+=`<div class="card" style="margin-top:10px"><input id="gn" placeholder="اسم المجموعة"><input id="gs" placeholder="${s=="f"?"اسم المشرفة":"اسم المشرف"}" style="margin-top:6px"><label class="meta">صورة المجموعة<input id="gp" type="file" accept="image/*"></label><button id="gv" style="width:100%;margin-top:6px">حفظ</button></div>`;return h}
+h+=`<button id="ng" style="width:100%">➕ إنشاء مجموعة</button>`;return h}
 function bindG(){const q=(s,f)=>{const e=$(s);if(e)e.onclick=f};
-q("dg",()=>{const b=$("dg");if(!b.dataset.c){b.dataset.c=1;b.textContent="⚠️ اضغط للتأكيد";return}const g=D.groups.find(x=>x.id==gsel);D.people.filter(p=>p.gid==g.id).forEach(p=>{if(DB)DB.collection("people").doc(p.id).delete().catch(()=>{})});D.people=D.people.filter(p=>p.gid!=g.id);D.groups=D.groups.filter(x=>x.id!=g.id);if(DB)DB.collection("groups").doc(g.id).delete().catch(()=>{});gsel=null;S();render()});q("jb2",()=>{const c=$("jc2").value.trim().toUpperCase();if(!c)return;joinCode(c)});q("bk",()=>{gsel=null;render()});q("ng",()=>{form="g";render()});
-document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{gsel=b.dataset.o;render()});
-document.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{const g=D.groups.find(x=>x.id==b.dataset.j),c=prompt?null:null;const e=document.createElement("div");b.parentElement.append(e);e.innerHTML=`<input id="jc" placeholder="كود الدخول" style="margin-top:6px"><button id="jk">دخول</button>`;e.querySelector("#jk").onclick=()=>{if(e.querySelector("#jc").value.trim().toUpperCase()==g.code){D.joined.push(g.id);S();render()}else e.querySelector("#jc").style.borderColor="red"}});
-q("sd",()=>{const t=$("mt").value.trim();if(!t)return;const m={id:id(),g:gsel,n:D.me.n,t,ts:Date.now(),u:UID||""};(D.msgs[gsel]=D.msgs[gsel]||[]).push(m);put("msgs",m);render();const c=$("ch");c.scrollTop=c.scrollHeight});
-q("gv",()=>{const n=$("gn").value.trim();if(!n)return;const f=$("gp").files[0];const fin=ph=>{const g={id:id(),sec:D.me.s,name:n,sup:$("gs").value||D.me.n,photo:ph,owner:D.me.id,code:Math.random().toString(36).slice(2,8).toUpperCase()};form=null;mkGroup(g)};
-if(!f)return fin("");const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=c.height=120;const x=c.getContext("2d"),m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,120,120);fin(c.toDataURL("image/jpeg",.7))};im.src=r.result};r.readAsDataURL(f)})}
+const sg=()=>{const e=$("sd");return e&&e.dataset.g};
+q("mbi",()=>pick(sg(),"image/*"));q("mbf",()=>pick(sg(),"*/*"));q("mbm",()=>recStart(sg()));
+const pc=$("ptc");if(pc)pc.onchange=()=>{if(pc.value==="")return;const c=CITIES[+pc.value];setLoc({n:c[0],la:c[1],lo:c[2],i:+pc.value})};
+q("ptg",()=>{if(!navigator.geolocation)return toast("جهازك لا يدعم تحديد الموقع");navigator.geolocation.getCurrentPosition(p=>setLoc({n:"موقعي الحالي",la:p.coords.latitude,lo:p.coords.longitude}),()=>toast("📍 تعذّر تحديد الموقع — اسمح بالوصول للموقع"),{timeout:10000})});
+q("pta",()=>{AUTO=!AUTO;try{localStorage.setItem("rf_auto",AUTO?"1":"0")}catch(e){}if(AUTO){autoFajr();toast("✅ وقت الفجر هيتضبط تلقائيًا كل يوم")}render()});
+q("jb2",()=>{const c=$("jc2").value.trim().toUpperCase();if(!c)return;joinCode(c)});q("ng",()=>pgPush({t:"ng"}));
+document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>pgPush({t:"g",id:b.dataset.o}));
+document.querySelectorAll("[data-dg]").forEach(b=>b.onclick=()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent="⚠️ اضغط للتأكيد";return}const g=D.groups.find(x=>x.id==b.dataset.dg);if(!g)return;D.people.filter(p=>p.gid==g.id).forEach(p=>{if(DB)DB.collection("people").doc(p.id).delete().catch(()=>{})});D.people=D.people.filter(p=>p.gid!=g.id);D.groups=D.groups.filter(x=>x.id!=g.id);if(DB)DB.collection("groups").doc(g.id).delete().catch(()=>{});S();render()});
+document.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{const g=D.groups.find(x=>x.id==b.dataset.j);if(b.parentElement.querySelector("#jc"))return;const e=document.createElement("div");b.parentElement.append(e);e.innerHTML=`<input id="jc" placeholder="كود الدخول" style="margin-top:6px"><button id="jk">دخول</button>`;e.querySelector("#jk").onclick=()=>{if(e.querySelector("#jc").value.trim().toUpperCase()==g.code){D.joined.push(g.id);S();render()}else e.querySelector("#jc").style.borderColor="red"}});
+q("sd",()=>{const t=$("mt").value.trim();if(!t)return;const gid=$("sd").dataset.g,m={id:id(),g:gid,n:D.me.n,t,ts:Date.now(),u:UID||""};(D.msgs[gid]=D.msgs[gid]||[]).push(m);put("msgs",m);render();const i=$("mt");if(i)i.focus()});
+q("gv",()=>{const n=$("gn").value.trim();if(!n)return toast("اكتب اسم المجموعة");const sp=$("gs").value||D.me.n,f=$("gp").files[0];const fin=ph=>{const g={id:id(),sec:D.me.s,name:n,sup:sp,photo:ph||"",owner:D.me.id,code:Math.random().toString(36).slice(2,8).toUpperCase()};pgBack();mkGroup(g)};if(!f)return fin("");img120(f,fin)})}
 function secBar(){return`<div class="row" style="margin:0 0 10px">${["m","f","k"].map(x=>x==D.me.s?`<button class="on" style="flex:1">${SN[x]}</button>`:`<button class="alt" disabled style="flex:1;opacity:.5">🔒 ${SN[x]}</button>`).join("")}</div>`}
 function toast(t){const e=document.createElement("div");e.textContent=t;e.style.cssText="position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#0b6b4a;color:#f4d675;padding:10px 18px;border-radius:30px;z-index:30;font-size:18px";document.body.append(e);setTimeout(()=>e.remove(),1800)}
-function formH(){return`<div class="card" style="margin-top:10px"><input id="fn" placeholder="الاسم الثلاثي"><input id="fa" placeholder="العنوان (اختياري)" style="margin-top:6px"><input id="ft" type="tel" placeholder="رقم التليفون (اختياري)" style="margin-top:6px"><label class="meta">الصورة الشخصية<input id="fp" type="file" accept="image/*"></label><button id="sv" style="width:100%;margin-top:6px">حفظ</button></div>`}
-function streak(p){let n=0,d=new Date();for(let j=0;j<400;j++){const[k,i]=ws(d);if((p.days[k]||[])[i])n++;else if(j>0)break;d=new Date(d.getTime()-864e5)}return n}
-function tot(p){return Object.values(p.days||{}).reduce((a,v)=>a+v.filter(Boolean).length,0)}
+function streak(p){let n=0,d=new Date();for(let j=0;j<400;j++){const[k,i]=ws(d);if((p.days[k]||[])[i]==1)n++;else if(j>0)break;d=new Date(d.getTime()-864e5)}return n}
+function tot(p){return Object.values(p.days||{}).reduce((a,v)=>a+v.filter(x=>x==1).length,0)}
 function rep(){const gs=D.groups.filter(g=>g.owner&&g.owner==D.me.id),L=D.people.filter(p=>gs.some(g=>g.id==p.gid)&&(cnt(p)<=2||!p.here));return`<h3>📋 تقرير مجموعتي — محتاجين تشجيع</h3>`+(!gs.length?'<div class="card">'+G('التقرير للمشرفين فقط: أنشئ مجموعة لتصبح مشرفها','التقرير للمشرفات فقط: أنشئي مجموعة لتصبحي مشرفتها')+'</div>':L.length?L.map(p=>`<div class="card">${esc(p.name)} — ${cnt(p)}/7 ${p.here?"":"🔴 في البيت"}</div>`).join(""):'<div class="card">'+G('ما شاء الله، الكل ملتزم 🌟','ما شاء الله، الكل ملتزمات 🌟')+'</div>')}
 function wall(){return`<h3>💌 حائط الشكر والدعاء</h3><div class="row" style="margin:0 0 8px"><input id="wt" placeholder="اكتب شكرًا أو دعاء ${G("لزميل","لزميلة")} (بدون اسم)"><button id="wb">نشر</button></div>`+(D.wall||[]).map(w=>`<div class="m">${esc(w.t)}</div>`).join("")}
 function bw(){const b=$("wb");if(b)b.onclick=()=>{const t=$("wt").value.trim();if(!t)return;const w={id:id(),t,ts:Date.now()};(D.wall=D.wall||[]).unshift(w);put("wall",w);render()};
-document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.w);p.wk=p.wk||[];if(!p.wk.includes(D.me.n))p.wk.push(D.me.n);put("people",p);render();if(p.tel){const t=String(p.tel).replace(/[^\d+]/g,"");if(t)location.href="tel:"+t;else toast("📵 رقم التليفون غير صحيح")}else toast("📵 مفيش رقم تليفون للشخص ده")})}
+document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{const p=D.people.find(x=>x.id==b.dataset.w);p.wk=p.wk||[];p.wk.push(dayKey(new Date())+"|"+D.me.n);if(p.wk.length>300)p.wk=p.wk.slice(-300);put("people",p);render();if(p.tel){const t=String(p.tel).replace(/[^\d+]/g,"");if(t)location.href="tel:"+t;else toast("📵 رقم التليفون غير صحيح")}else toast("📵 مفيش رقم تليفون للشخص ده")})}
 function vk(x){return/سورة/.test(x[1])?0:/رواه|متفق/.test(x[1])?1:2}
 function fadl(){const t=V[Math.floor(Date.now()/864e5)%V.length];
 let h=`<div class="ban"><div style="font-size:13px">✨ ${["آية","حديث","حكمة"][vk(t)]} اليوم</div><div style="font-size:19px;margin:6px 0">${t[0]}</div><div style="font-size:13px">${t[1]}</div></div>`;
 [["📖 آيات عن الفجر",0],["🕌 أحاديث في فضل الفجر",1],["💡 حِكَم وتشجيع",2]].forEach(a=>{h+=`<h3>${a[0]}</h3>`+V.filter(x=>vk(x)==a[1]).map(x=>`<div class="card"><div style="font-size:17px;line-height:1.9">${x[0]}</div><div class="meta">${x[1]}</div></div>`).join("")});return h}
-function splash(){const v=V[Math.floor(Math.random()*V.length)];$("ov").innerHTML=`<div class="ov"><h2 style="color:#f1c866;margin:0">🌅 رجال الفجر</h2><div class="v" style="font-size:21px;line-height:2">${v[0]}<div class="meta" style="color:#f1c866;margin-top:6px">${v[1]}</div></div><button id="go">بسم الله، ادخل 🌟</button></div>`;$("go").onclick=()=>$("ov").innerHTML=""}
+function splash(){const v=V[Math.floor(Math.random()*V.length)];$("ov").innerHTML=`<div class="ov"><h2 style="color:#f1c866;margin:0">🌅 رجال الفجر</h2><div class="v" style="font-size:21px;line-height:2">${v[0]}<div class="meta" style="color:#f1c866;margin-top:6px">${v[1]}</div></div><div id="qh" class="meta" style="display:none;color:#f1c866">🔊 المس الشاشة لسماع الآية</div><button id="go">بسم الله، ادخل 🌟</button></div>`;$("go").onclick=()=>$("ov").innerHTML=""}
 function render(){head();if(!D.me){welcome();return}if(!D.me.id){D.me.id=id();S()}
-$("mn").innerHTML=tab=="ind"?ind():tab=="grp"?grp():tab=="fadl"?fadl():tab=="rep"?rep():tab=="wall"?wall():hero();bind();bindG();bw()}
+$("mn").innerHTML=tab=="ind"?ind():tab=="grp"?grp():tab=="fadl"?fadl():tab=="rep"?rep():tab=="wall"?wall():hero();drawPG();after()}
 const P=[["#1b2a6b","#ff9a5a","#ffe08a","#10303a","#0a1f27"],["#0f4c5c","#f4a259","#fff1b8","#0b2e2a","#07201d"],["#2d1b69","#f78fb3","#ffd6a5","#1d1a3b","#120f2a"],["#064e3b","#fcd34d","#fff7cc","#053b2e","#032a21"],["#1e3a8a","#93c5fd","#fef9c3","#0f2557","#0a1a3d"],["#7c2d12","#fdba74","#fff3c4","#431407","#2b0d04"],["#312e81","#fbbf24","#fffbeb","#1e1b4b","#14123a"],["#134e4a","#99f6e4","#fffde7","#0b3a37","#062826"],["#4a044e","#fb923c","#ffedd5","#2e0231","#1b0120"],["#0c4a6e","#fda4af","#fff1f2","#082f49","#051d2e"],["#14532d","#bef264","#fefce8","#0b3a1d","#06240f"],["#3b0764","#67e8f9","#fdf4ff","#240443","#16022a"],["#7f1d1d","#fcd34d","#fffbeb","#450a0a","#2a0505"]];
 let ARTD=null;function artDay(){const n=new Date(),[h,m]=String(D.fajr||"04:50").split(":").map(Number),t=new Date(n);t.setHours(h,m,0,0);const b=n>=t?n:new Date(n-864e5);return Math.floor((b.getTime()-b.getTimezoneOffset()*6e4)/864e5)}
 function art(){const d=artDay();ARTD=d;const [a,b,u,l1,l2]=P[(d*5)%P.length],t=d%6,x=80+(d*37)%240;let c=t==5?"":`<circle cx="${x}" cy="135" r="${22+d%3*4}" fill="${u}"/>`;
@@ -223,5 +424,5 @@ if(t==3)c+=`<rect y="140" width="400" height="60" fill="${l1}"/><rect x="${x-24}
 if(t==4)c+=`<path d="M0 175Q100 140 200 172T400 158V200H0z" fill="${l1}"/><path d="M0 195Q150 170 400 190V200H0z" fill="${l2}"/><path d="M305 200Q315 150 298 108" stroke="${l2}" stroke-width="5" fill="none"/><path d="M298 108q-30-10-46 12M298 108q30-10 46 12M298 108q-22-30-52-24M298 108q22-30 52-24M298 108q0-30 0-36" stroke="${l2}" stroke-width="4" fill="none"/>`;
 if(t==5){for(let i=0;i<26;i++)c+=`<circle cx="${(i*97+d*13)%400}" cy="${(i*53+d*7)%110}" r="${1+i%2*.8}" fill="#fff" opacity=".8"/>`;c+=`<circle cx="330" cy="45" r="17" fill="${u}"/><circle cx="338" cy="41" r="15" fill="${a}"/><path d="M0 175Q100 140 200 172T400 158V200H0z" fill="${l1}"/><path d="M0 195Q150 170 400 190V200H0z" fill="${l2}"/>`}
 $("art").innerHTML=`<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="200" fill="url(#sk)"/>${c}</svg><div style="position:absolute;inset:0;background:linear-gradient(#0000,#0008)"></div>`}
-art();render();tick();if(D.me)splash();boot();if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});setInterval(tick,1000);
+try{history.replaceState({pg:0},"")}catch(e){}art();render();tick();if(D.me)splash();qtry();boot();if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});setInterval(tick,1000);
 </script></body></html>
